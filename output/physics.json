@@ -693,7 +693,8 @@
               ],
               "weight_modifiers": [
                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
               ],
               "potential": [],
               "weight_rules": [
@@ -709,6 +710,13 @@
                   "if": {
                     "fact": "has_ethic",
                     "value": "ethic_fanatic_militarist"
+                  }
+                },
+                {
+                  "factor": 1.75,
+                  "if": {
+                    "fact": "has_ethic",
+                    "value": "ethic_absolute_militarist"
                   }
                 }
               ],
@@ -748,7 +756,8 @@
                   ],
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -764,6 +773,13 @@
                       "if": {
                         "fact": "has_ethic",
                         "value": "ethic_fanatic_militarist"
+                      }
+                    },
+                    {
+                      "factor": 1.75,
+                      "if": {
+                        "fact": "has_ethic",
+                        "value": "ethic_absolute_militarist"
                       }
                     }
                   ],
@@ -803,7 +819,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -819,6 +836,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -858,7 +882,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -874,6 +899,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -977,6 +1009,7 @@
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
                     "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic",
                     "(×<b style='color:red'>0.5</b>) Does NOT have Technology: Red Lasers"
                   ],
                   "potential": [],
@@ -993,6 +1026,13 @@
                       "if": {
                         "fact": "has_ethic",
                         "value": "ethic_fanatic_militarist"
+                      }
+                    },
+                    {
+                      "factor": 1.75,
+                      "if": {
+                        "fact": "has_ethic",
+                        "value": "ethic_absolute_militarist"
                       }
                     },
                     {
@@ -1038,7 +1078,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -1054,6 +1095,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -1088,7 +1136,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -1104,6 +1153,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -1155,6 +1211,7 @@
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
                     "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic",
                     "(×<b style='color:red'>0.5</b>) Does NOT have Technology: Red Lasers"
                   ],
                   "potential": [],
@@ -1171,6 +1228,13 @@
                       "if": {
                         "fact": "has_ethic",
                         "value": "ethic_fanatic_militarist"
+                      }
+                    },
+                    {
+                      "factor": 1.75,
+                      "if": {
+                        "fact": "has_ethic",
+                        "value": "ethic_absolute_militarist"
                       }
                     },
                     {
@@ -1221,7 +1285,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -1237,6 +1302,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -1276,7 +1348,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -1292,6 +1365,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -1570,7 +1650,7 @@
                     "(×<b style='color:lime'>1.25</b>) Has Discovery Traditions Tradition",
                     "(×<b style='color:lime'>1.5</b>) Has Grasp the Void Ascension Perk",
                     "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Has Government Civic: Eager Explorers<br/>    •   Has Government Civic: Privatized Exploration<br/>    •   Has Government Civic: Stargazers<br/>    •   Has Government Civic: Exploration Protocols",
-                    "(×<b style='color:lime'>10.0</b>) Has the chosen_empire country flag"
+                    "(×<b style='color:lime'>10.0</b>) Has the chosen empire country flag"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -1618,12 +1698,270 @@
                     {
                       "factor": 10.0,
                       "if": {
-                        "unknown": "Has the chosen_empire country flag"
+                        "unknown": "Has the chosen empire country flag"
                       }
                     }
                   ],
                   "potential_rules": [],
                   "children": [
+                    {
+                      "key": "tech_wormhole_stabilization",
+                      "name": "Wormhole Stabilization",
+                      "description": "A naturally occurring subspace wormhole is a fickle thing, and its fluctuating energy levels typically make it impossible to travel safely between its linked apertures. There are ways to temporarily stabilize its matrix, however.",
+                      "area": "physics",
+                      "base_factor": 0.5,
+                      "base_weight": 32.5,
+                      "category": "Particles",
+                      "cost": 4000,
+                      "feature_unlocks": [
+                        "<b>Feature : </b>Wormhole Travel"
+                      ],
+                      "is_dangerous": false,
+                      "is_rare": true,
+                      "is_start_tech": false,
+                      "prerequisites": [
+                        "tech_hyper_drive_2"
+                      ],
+                      "tier": 3,
+                      "prerequisites_names": [
+                        {
+                          "name": "Hyperlane Breach Points",
+                          "key": "tech_hyper_drive_2"
+                        }
+                      ],
+                      "weight_modifiers": [
+                        "(×<b style='color:red'>0.5</b>) All must be false<br/>    •   Has council member with trait: Expertise: Particles<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
+                        "(×<b style='color:lime'>1.25</b>) Has Discovery Traditions Tradition",
+                        "(×<b style='color:lime'>1.5</b>) Has Grasp the Void Ascension Perk",
+                        "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Has Government Civic: Eager Explorers<br/>    •   Has Government Civic: Privatized Exploration<br/>    •   Has Government Civic: Stargazers<br/>    •   Has Government Civic: Exploration Protocols",
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has encountered a Natural Wormhole<br/>    •   Any Country Relation<br/>\t    •   Is of country type: default<br/>\t    •   Has communication with our Empire<br/>\t    •   Has Technology: Wormhole Stabilization",
+                        "(×<b style='color:lime'>4.0</b>) Controls a system with a Natural Wormhole",
+                        "(×<b style='color:lime'>10.0</b>) Has the chosen empire country flag"
+                      ],
+                      "potential": [],
+                      "weight_rules": [
+                        {
+                          "factor": 0.5,
+                          "if": {
+                            "none": [
+                              {
+                                "fact": "has_trait_in_council",
+                                "value": "leader_trait_expertise_particles"
+                              },
+                              {
+                                "fact": "has_trait_in_council",
+                                "value": "leader_trait_curator"
+                              },
+                              {
+                                "fact": "has_trait_in_council",
+                                "value": "leader_trait_spark_of_genius"
+                              },
+                              {
+                                "fact": "has_trait_in_council",
+                                "value": "leader_trait_spark_of_genius_2"
+                              },
+                              {
+                                "fact": "has_trait_in_council",
+                                "value": "leader_trait_maniacal"
+                              },
+                              {
+                                "fact": "has_trait_in_council",
+                                "value": "leader_trait_maniacal_2"
+                              },
+                              {
+                                "fact": "has_trait_in_council",
+                                "value": "leader_trait_maniacal_3"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 1.25,
+                          "if": {
+                            "fact": "has_tradition",
+                            "value": "tr_discovery_adopt"
+                          }
+                        },
+                        {
+                          "factor": 1.5,
+                          "if": {
+                            "fact": "has_ascension_perk",
+                            "value": "ap_grasp_the_void"
+                          }
+                        },
+                        {
+                          "factor": 5.0,
+                          "if": {
+                            "all": [
+                              {
+                                "any": [
+                                  {
+                                    "fact": "has_civic",
+                                    "value": "civic_eager_explorers"
+                                  },
+                                  {
+                                    "fact": "has_civic",
+                                    "value": "civic_privatized_exploration"
+                                  },
+                                  {
+                                    "fact": "has_civic",
+                                    "value": "civic_hive_stargazers"
+                                  },
+                                  {
+                                    "fact": "has_civic",
+                                    "value": "civic_machine_exploration_protocol"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0.0,
+                          "if": {
+                            "none": [
+                              {
+                                "unknown": "Has encountered a Natural Wormhole"
+                              },
+                              {
+                                "unknown": "Any Country Relation\n    •   Is of country type: default\n    •   Has communication with our Empire\n    •   Has Technology: Wormhole Stabilization"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 4.0,
+                          "if": {
+                            "unknown": "Controls a system with a Natural Wormhole"
+                          }
+                        },
+                        {
+                          "factor": 10.0,
+                          "if": {
+                            "unknown": "Has the chosen empire country flag"
+                          }
+                        }
+                      ],
+                      "potential_rules": [],
+                      "children": [
+                        {
+                          "key": "tech_dyson_gun",
+                          "name": "Stellar Cannon",
+                          "description": "Allows us to shoot our energy stockpile at targeted systems",
+                          "area": "engineering",
+                          "base_factor": 0.5,
+                          "base_weight": 25.0,
+                          "category": "Materials",
+                          "cost": 6000,
+                          "feature_unlocks": [
+                            "<b>Mega-Structure</b>: Stellar Cannon",
+                            "<b>Mega-Structure</b>: Stellar Cannon 1",
+                            "<b>Mega-Structure</b>: Stellar Cannon 2",
+                            "<b>Mega-Structure</b>: Stellar Cannon 3"
+                          ],
+                          "is_dangerous": false,
+                          "is_rare": true,
+                          "is_start_tech": false,
+                          "prerequisites": [
+                            "tech_wormhole_stabilization",
+                            "tech_lasers_3"
+                          ],
+                          "tier": 3,
+                          "prerequisites_names": [
+                            {
+                              "name": "Wormhole Stabilization",
+                              "key": "tech_wormhole_stabilization"
+                            },
+                            {
+                              "name": "UV Lasers",
+                              "key": "tech_lasers_3"
+                            }
+                          ],
+                          "weight_modifiers": [
+                            "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Expertise: Materials<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
+                            "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has megastructure: Stellar Cannon<br/>    •   Has megastructure: Stellar Cannon 1<br/>    •   Has megastructure: Stellar Cannon 2<br/>    •   Has megastructure: Stellar Cannon 3"
+                          ],
+                          "potential": [
+                            "Has DLC Nomads",
+                            "Is NOT Nomadic"
+                          ],
+                          "weight_rules": [
+                            {
+                              "factor": 0.2,
+                              "if": {
+                                "none": [
+                                  {
+                                    "fact": "has_trait_in_council",
+                                    "value": "leader_trait_expertise_materials"
+                                  },
+                                  {
+                                    "fact": "has_trait_in_council",
+                                    "value": "leader_trait_curator"
+                                  },
+                                  {
+                                    "fact": "has_trait_in_council",
+                                    "value": "leader_trait_spark_of_genius"
+                                  },
+                                  {
+                                    "fact": "has_trait_in_council",
+                                    "value": "leader_trait_spark_of_genius_2"
+                                  },
+                                  {
+                                    "fact": "has_trait_in_council",
+                                    "value": "leader_trait_maniacal"
+                                  },
+                                  {
+                                    "fact": "has_trait_in_council",
+                                    "value": "leader_trait_maniacal_2"
+                                  },
+                                  {
+                                    "fact": "has_trait_in_council",
+                                    "value": "leader_trait_maniacal_3"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "factor": 2.0,
+                              "if": {
+                                "any": [
+                                  {
+                                    "unknown": "Has megastructure: Stellar Cannon"
+                                  },
+                                  {
+                                    "unknown": "Has megastructure: Stellar Cannon 1"
+                                  },
+                                  {
+                                    "unknown": "Has megastructure: Stellar Cannon 2"
+                                  },
+                                  {
+                                    "unknown": "Has megastructure: Stellar Cannon 3"
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "potential_rules": [
+                            {
+                              "all": [
+                                {
+                                  "fact": "host_has_dlc",
+                                  "value": "Nomads"
+                                }
+                              ]
+                            },
+                            {
+                              "unknown": "Is NOT Nomadic"
+                            }
+                          ],
+                          "children": [],
+                          "is_event": false,
+                          "source": "vanilla"
+                        }
+                      ],
+                      "is_event": false,
+                      "source": "vanilla"
+                    },
                     {
                       "key": "tech_hyper_drive_3",
                       "name": "Hyperspace Slipstreams",
@@ -1733,8 +2071,8 @@
                             "(×<b style='color:lime'>1.25</b>) Has Discovery Traditions Tradition",
                             "(×<b style='color:lime'>1.5</b>) Has Grasp the Void Ascension Perk",
                             "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Has Government Civic: Eager Explorers<br/>    •   Has Government Civic: Privatized Exploration<br/>    •   Has Government Civic: Stargazers<br/>    •   Has Government Civic: Exploration Protocols",
-                            "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   One must be true<br/>\t    •   Has encountered a Gateway<br/>\t    •   Has encountered a bypass_lgate<br/>    •   Any Country Relation<br/>\t    •   Is of country type: default<br/>\t    •   Has communication with our Empire<br/>\t    •   Has Technology: Gateway Activation",
-                            "(×<b style='color:lime'>4.0</b>) One must be true<br/>    •   Controls a system with a Gateway<br/>    •   Controls a system with a bypass_lgate"
+                            "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   One must be true<br/>\t    •   Has encountered a Gateway<br/>\t    •   Has encountered a L-Gate<br/>    •   Any Country Relation<br/>\t    •   Is of country type: default<br/>\t    •   Has communication with our Empire<br/>\t    •   Has Technology: Gateway Activation",
+                            "(×<b style='color:lime'>4.0</b>) One must be true<br/>    •   Controls a system with a Gateway<br/>    •   Controls a system with a L-Gate"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -1824,7 +2162,7 @@
                                         "unknown": "Has encountered a Gateway"
                                       },
                                       {
-                                        "unknown": "Has encountered a bypass_lgate"
+                                        "unknown": "Has encountered a L-Gate"
                                       }
                                     ]
                                   },
@@ -1842,7 +2180,7 @@
                                     "unknown": "Controls a system with a Gateway"
                                   },
                                   {
-                                    "unknown": "Controls a system with a bypass_lgate"
+                                    "unknown": "Controls a system with a L-Gate"
                                   }
                                 ]
                               }
@@ -2012,11 +2350,11 @@
                         }
                       ],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has_market_access country flag",
-                        "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Expertise: Particles<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has encountered a bypass_relay_bypass",
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has market access country flag",
+                        "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Expertise: Particles<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has encountered a Hyper Relay",
                         "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has megastructure: Hyper Relay<br/>    •   Has megastructure: Ruined Hyper Relay<br/>    •   Has megastructure: Hyper Relay",
                         "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Finished Tradition",
-                        "(×<b style='color:lime'>1.5</b>) Has encountered a bypass_relay_bypass",
+                        "(×<b style='color:lime'>1.5</b>) Has encountered a Hyper Relay",
                         "(×<b style='color:lime'>1.25</b>) Has Technology: Speculative Hyperlane Breaching",
                         "(×<b style='color:lime'>1.5</b>) Has Grasp the Void Ascension Perk",
                         "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Has Government Civic: Eager Explorers<br/>    •   Has Government Civic: Privatized Exploration<br/>    •   Has Government Civic: Stargazers<br/>    •   Has Government Civic: Exploration Protocols"
@@ -2038,7 +2376,7 @@
                                 "value": "tech_rare_crystals"
                               },
                               {
-                                "unknown": "Has the has_market_access country flag"
+                                "unknown": "Has the has market access country flag"
                               }
                             ]
                           }
@@ -2076,7 +2414,7 @@
                                 "value": "leader_trait_maniacal_3"
                               },
                               {
-                                "unknown": "Has encountered a bypass_relay_bypass"
+                                "unknown": "Has encountered a Hyper Relay"
                               }
                             ]
                           }
@@ -2111,7 +2449,7 @@
                         {
                           "factor": 1.5,
                           "if": {
-                            "unknown": "Has encountered a bypass_relay_bypass"
+                            "unknown": "Has encountered a Hyper Relay"
                           }
                         },
                         {
@@ -2166,149 +2504,6 @@
                           ]
                         }
                       ],
-                      "children": [],
-                      "is_event": false,
-                      "source": "vanilla"
-                    },
-                    {
-                      "key": "tech_wormhole_stabilization",
-                      "name": "Wormhole Stabilization",
-                      "description": "A naturally occurring subspace wormhole is a fickle thing, and its fluctuating energy levels typically make it impossible to travel safely between its linked apertures. There are ways to temporarily stabilize its matrix, however.",
-                      "area": "physics",
-                      "base_factor": 0.5,
-                      "base_weight": 32.5,
-                      "category": "Particles",
-                      "cost": 4000,
-                      "feature_unlocks": [
-                        "<b>Feature : </b>Wormhole Travel"
-                      ],
-                      "is_dangerous": false,
-                      "is_rare": true,
-                      "is_start_tech": false,
-                      "prerequisites": [
-                        "tech_hyper_drive_2"
-                      ],
-                      "tier": 3,
-                      "prerequisites_names": [
-                        {
-                          "name": "Hyperlane Breach Points",
-                          "key": "tech_hyper_drive_2"
-                        }
-                      ],
-                      "weight_modifiers": [
-                        "(×<b style='color:red'>0.5</b>) All must be false<br/>    •   Has council member with trait: Expertise: Particles<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
-                        "(×<b style='color:lime'>1.25</b>) Has Discovery Traditions Tradition",
-                        "(×<b style='color:lime'>1.5</b>) Has Grasp the Void Ascension Perk",
-                        "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Has Government Civic: Eager Explorers<br/>    •   Has Government Civic: Privatized Exploration<br/>    •   Has Government Civic: Stargazers<br/>    •   Has Government Civic: Exploration Protocols",
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has encountered a Natural Wormhole<br/>    •   Any Country Relation<br/>\t    •   Is of country type: default<br/>\t    •   Has communication with our Empire<br/>\t    •   Has Technology: Wormhole Stabilization",
-                        "(×<b style='color:lime'>4.0</b>) Controls a system with a Natural Wormhole",
-                        "(×<b style='color:lime'>10.0</b>) Has the chosen_empire country flag"
-                      ],
-                      "potential": [],
-                      "weight_rules": [
-                        {
-                          "factor": 0.5,
-                          "if": {
-                            "none": [
-                              {
-                                "fact": "has_trait_in_council",
-                                "value": "leader_trait_expertise_particles"
-                              },
-                              {
-                                "fact": "has_trait_in_council",
-                                "value": "leader_trait_curator"
-                              },
-                              {
-                                "fact": "has_trait_in_council",
-                                "value": "leader_trait_spark_of_genius"
-                              },
-                              {
-                                "fact": "has_trait_in_council",
-                                "value": "leader_trait_spark_of_genius_2"
-                              },
-                              {
-                                "fact": "has_trait_in_council",
-                                "value": "leader_trait_maniacal"
-                              },
-                              {
-                                "fact": "has_trait_in_council",
-                                "value": "leader_trait_maniacal_2"
-                              },
-                              {
-                                "fact": "has_trait_in_council",
-                                "value": "leader_trait_maniacal_3"
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "factor": 1.25,
-                          "if": {
-                            "fact": "has_tradition",
-                            "value": "tr_discovery_adopt"
-                          }
-                        },
-                        {
-                          "factor": 1.5,
-                          "if": {
-                            "fact": "has_ascension_perk",
-                            "value": "ap_grasp_the_void"
-                          }
-                        },
-                        {
-                          "factor": 5.0,
-                          "if": {
-                            "all": [
-                              {
-                                "any": [
-                                  {
-                                    "fact": "has_civic",
-                                    "value": "civic_eager_explorers"
-                                  },
-                                  {
-                                    "fact": "has_civic",
-                                    "value": "civic_privatized_exploration"
-                                  },
-                                  {
-                                    "fact": "has_civic",
-                                    "value": "civic_hive_stargazers"
-                                  },
-                                  {
-                                    "fact": "has_civic",
-                                    "value": "civic_machine_exploration_protocol"
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "factor": 0.0,
-                          "if": {
-                            "none": [
-                              {
-                                "unknown": "Has encountered a Natural Wormhole"
-                              },
-                              {
-                                "unknown": "Any Country Relation\n    •   Is of country type: default\n    •   Has communication with our Empire\n    •   Has Technology: Wormhole Stabilization"
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "factor": 4.0,
-                          "if": {
-                            "unknown": "Controls a system with a Natural Wormhole"
-                          }
-                        },
-                        {
-                          "factor": 10.0,
-                          "if": {
-                            "unknown": "Has the chosen_empire country flag"
-                          }
-                        }
-                      ],
-                      "potential_rules": [],
                       "children": [],
                       "is_event": false,
                       "source": "vanilla"
@@ -2424,7 +2619,8 @@
                           "prerequisites_names": [],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -2440,6 +2636,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -2473,7 +2676,8 @@
                               ],
                               "weight_modifiers": [
                                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                               ],
                               "potential": [],
                               "weight_rules": [
@@ -2489,6 +2693,13 @@
                                   "if": {
                                     "fact": "has_ethic",
                                     "value": "ethic_fanatic_militarist"
+                                  }
+                                },
+                                {
+                                  "factor": 1.75,
+                                  "if": {
+                                    "fact": "has_ethic",
+                                    "value": "ethic_absolute_militarist"
                                   }
                                 }
                               ],
@@ -2600,8 +2811,8 @@
                       "tier": 3,
                       "prerequisites_names": [],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   Has Fanatic Pacifist Ethic",
-                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic",
+                        "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic",
+                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic",
                         "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
                         "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II",
                         "(×<b style='color:lime'>4.0</b>) One must be true<br/>    •   Has megastructure: Quantum Catapult Single Array<br/>    •   Has megastructure: Quantum Catapult Twin Arrays<br/>    •   Has megastructure: Quantum Catapult<br/>    •   Has megastructure: Quantum Catapult<br/>    •   Has megastructure: Quantum Catapult Twin Arrays<br/>    •   Has megastructure: Ruined Quantum Catapult<br/>    •   Has megastructure: Ruined Quantum Catapult",
@@ -2612,7 +2823,7 @@
                       ],
                       "potential": [
                         "Has DLC Overlord",
-                        "One must be true\n    •   Has Technology: Mega-Engineering\n    •   Has the has_quantum_catapult_insight country flag\n    •   Has Slingshot to the Stars Origin"
+                        "One must be true\n    •   Has Technology: Mega-Engineering\n    •   Has the has quantum catapult insight country flag\n    •   Has Slingshot to the Stars Origin"
                       ],
                       "weight_rules": [
                         {
@@ -2628,8 +2839,16 @@
                                   {
                                     "all": [
                                       {
-                                        "fact": "has_ethic",
-                                        "value": "ethic_fanatic_pacifist"
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_fanatic_pacifist"
+                                          },
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_absolute_pacifist"
+                                          }
+                                        ]
                                       }
                                     ]
                                   }
@@ -2651,8 +2870,16 @@
                                   {
                                     "all": [
                                       {
-                                        "fact": "has_ethic",
-                                        "value": "ethic_fanatic_militarist"
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_fanatic_militarist"
+                                          },
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_absolute_militarist"
+                                          }
+                                        ]
                                       }
                                     ]
                                   }
@@ -2808,7 +3035,7 @@
                               "value": "tech_mega_engineering"
                             },
                             {
-                              "unknown": "Has the has_quantum_catapult_insight country flag"
+                              "unknown": "Has the has quantum catapult insight country flag"
                             },
                             {
                               "fact": "has_origin",
@@ -3869,7 +4096,7 @@
                   "prerequisites_names": [],
                   "weight_modifiers": [
                     "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Any Owned Planet<br/>\t    •   null<br/>\t\t    •   If<br/>\t\t\t    •   Uses district set: habitat<br/>\t\t    •   Otherwise<br/>    •   Any Planet within borders<br/>\t    •   One must be true<br/>\t\t    •   Has deposit +1<br/>\t\t    •   Has deposit +2<br/>\t\t    •   Has deposit +3<br/>\t\t    •   Has deposit +4<br/>\t\t    •   Has deposit +5",
-                    "(×<b style='color:red'>0.0</b>) Does NOT have the volatile_motes_found country flag"
+                    "(×<b style='color:red'>0.0</b>) Does NOT have the volatile motes found country flag"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -3891,7 +4118,7 @@
                       "if": {
                         "none": [
                           {
-                            "unknown": "Has the volatile_motes_found country flag"
+                            "unknown": "Has the volatile motes found country flag"
                           }
                         ]
                       }
@@ -4010,7 +4237,8 @@
                           "prerequisites_names": [],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -4026,6 +4254,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -4064,7 +4299,8 @@
                               ],
                               "weight_modifiers": [
                                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                               ],
                               "potential": [],
                               "weight_rules": [
@@ -4080,6 +4316,13 @@
                                   "if": {
                                     "fact": "has_ethic",
                                     "value": "ethic_fanatic_militarist"
+                                  }
+                                },
+                                {
+                                  "factor": 1.75,
+                                  "if": {
+                                    "fact": "has_ethic",
+                                    "value": "ethic_absolute_militarist"
                                   }
                                 }
                               ],
@@ -4170,7 +4413,7 @@
                   "tier": 2,
                   "prerequisites_names": [],
                   "weight_modifiers": [
-                    "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has the $astral_threads$ Found: country flag<br/>    •   Any System within borders<br/>\t    •   One must be true<br/>\t\t    •   Any Planet<br/>\t\t\t    •   Has £astral_threads£ $astral_threads$ greater than 0<br/>    •   All must be true<br/>\t    •   Is Nomadic<br/>\t    •   Any Owned Starbase<br/>\t\t    •   Has starbase size: Waystation<br/>\t\t    •   Solar System<br/>\t\t\t    •   One must be true<br/>\t\t\t\t    •   Any Planet<br/>\t\t\t\t\t    •   Has £astral_threads£ $astral_threads$ greater than 0<br/>    •   Any Country Relation<br/>\t    •   All must be true<br/>\t\t    •   Is of country type: default<br/>\t\t    •   Has communication with our Empire<br/>\t\t    •   Has Technology: Astral Harvesting",
+                    "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has the astral threads found country flag<br/>    •   Any System within borders<br/>\t    •   One must be true<br/>\t\t    •   Any Planet<br/>\t\t\t    •   Has £astral_threads£ $astral_threads$ greater than 0<br/>    •   All must be true<br/>\t    •   Is Nomadic<br/>\t    •   Any Owned Starbase<br/>\t\t    •   Has starbase size: Waystation<br/>\t\t    •   Solar System<br/>\t\t\t    •   One must be true<br/>\t\t\t\t    •   Any Planet<br/>\t\t\t\t\t    •   Has £astral_threads£ $astral_threads$ greater than 0<br/>    •   Any Country Relation<br/>\t    •   All must be true<br/>\t\t    •   Is of country type: default<br/>\t\t    •   Has communication with our Empire<br/>\t\t    •   Has Technology: Astral Harvesting",
                     "(×<b style='color:lime'>2.0</b>) Any System within borders<br/>    •   One must be true<br/>\t    •   Any Planet<br/>\t\t    •   Is astral scar",
                     "(×<b style='color:lime'>2.0</b>) Any Owned Starbase<br/>    •   Has starbase size: Waystation<br/>    •   Solar System<br/>\t    •   One must be true<br/>\t\t    •   Any Planet<br/>\t\t\t    •   Is astral scar"
                   ],
@@ -4183,7 +4426,7 @@
                       "if": {
                         "none": [
                           {
-                            "unknown": "Has the $astral_threads$ Found: country flag"
+                            "unknown": "Has the astral threads found country flag"
                           },
                           {
                             "unknown": "Any System within borders\n    •   One must be true\n\t    •   Any Planet\n\t\t    •   Has £astral_threads£ $astral_threads$ greater than 0"
@@ -4506,7 +4749,7 @@
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Prosperity Traditions Tradition",
                     "(×<b style='color:lime'>1.5</b>) Is prospectorium specialist subject",
-                    "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Number of Generator District is greater than 0<br/>    •   Number of Reactor District is greater than 0<br/>    •   Number of Photosynthesis Field is greater than 0<br/>    •   Number of Geothermal Powerplant is greater than 0<br/>    •   One must be true<br/>\t    •   One must be true<br/>\t\t    •   Has zone: Energy Generation<br/>\t\t    •   Has zone: Solar Mycolungs<br/>\t\t    •   Has zone: Energy Generation<br/>\t\t    •   Has zone: Energy Generation<br/>\t\t    •   Has zone: Energy Generation<br/>\t    •   One must be true<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t    •   Has zone: Solar Farming Bays<br/>\t    •   Has zone: Engine Bypass<br/>\t    •   Has zone: Shield Overclocker<br/>\t    •   Has zone: High-Energy Particle Accelerator"
+                    "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Number of Generator District is greater than 0<br/>    •   Number of Reactor District is greater than 0<br/>    •   Number of Photosynthesis Field is greater than 0<br/>    •   Number of Geothermal Power Plant is greater than 0<br/>    •   One must be true<br/>\t    •   One must be true<br/>\t\t    •   Has zone: Energy Generation<br/>\t\t    •   Has zone: Solar Mycolungs<br/>\t\t    •   Has zone: Energy Generation<br/>\t\t    •   Has zone: Energy Generation<br/>\t\t    •   Has zone: Energy Generation<br/>\t    •   One must be true<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t\t    •   Has zone: Volatile Motes Harvesting<br/>\t    •   Has zone: Solar Farming Bays<br/>\t    •   Has zone: Engine Bypass<br/>\t    •   Has zone: Shield Overclocker<br/>\t    •   Has zone: High-Energy Particle Accelerator"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -4537,7 +4780,7 @@
                             "unknown": "Number of Photosynthesis Field is greater than 0"
                           },
                           {
-                            "unknown": "Number of Geothermal Powerplant is greater than 0"
+                            "unknown": "Number of Geothermal Power Plant is greater than 0"
                           },
                           {
                             "all": [
@@ -4642,7 +4885,7 @@
                         }
                       ],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Exotic Gas Extraction<br/>    •   Has Technology: Exotic Gas Refining<br/>    •   Has the has_market_access country flag",
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Exotic Gas Extraction<br/>    •   Has Technology: Exotic Gas Refining<br/>    •   Has the has market access country flag",
                         "(×<b style='color:lime'>2.0</b>) Has Prosperity Traditions Tradition",
                         "(×<b style='color:lime'>1.5</b>) Is prospectorium specialist subject"
                       ],
@@ -4661,7 +4904,7 @@
                                 "value": "tech_exotic_gases"
                               },
                               {
-                                "unknown": "Has the has_market_access country flag"
+                                "unknown": "Has the has market access country flag"
                               }
                             ]
                           }
@@ -4917,7 +5160,7 @@
                         }
                       ],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Exotic Gas Extraction<br/>    •   Has Technology: Exotic Gas Refining<br/>    •   Has the has_market_access country flag",
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Exotic Gas Extraction<br/>    •   Has Technology: Exotic Gas Refining<br/>    •   Has the has market access country flag",
                         "(×) Has council member with trait: Curator",
                         "(×) Has council member with trait: Cunning",
                         "(×<b style='color:lime'>5.0</b>) Has Subterfuge Traditions Tradition",
@@ -4940,7 +5183,7 @@
                                 "value": "tech_exotic_gases"
                               },
                               {
-                                "unknown": "Has the has_market_access country flag"
+                                "unknown": "Has the has market access country flag"
                               }
                             ]
                           }
@@ -6026,7 +6269,7 @@
                     }
                   ],
                   "weight_modifiers": [
-                    "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Mote Stabilization<br/>    •   Has Technology: Volatile Material Plants<br/>    •   Has the has_market_access country flag",
+                    "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Mote Stabilization<br/>    •   Has Technology: Volatile Material Plants<br/>    •   Has the has market access country flag",
                     "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 25",
                     "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 30",
                     "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 35",
@@ -6050,7 +6293,7 @@
                             "value": "tech_volatile_motes"
                           },
                           {
-                            "unknown": "Has the has_market_access country flag"
+                            "unknown": "Has the has market access country flag"
                           }
                         ]
                       }
@@ -7071,8 +7314,10 @@
                             "(×<b style='color:red'>0.5</b>) All must be false<br/>    •   Has council member with trait: Expertise: Computing<br/>    •   Has council member with trait: Curator",
                             "(×<b style='color:red'>0.75</b>) Has Pacifist Ethic",
                             "(×<b style='color:red'>0.65</b>) Has Fanatic Pacifist Ethic",
+                            "(×<b style='color:red'>0.5</b>) Has Absolute Pacifist Ethic",
                             "(×<b style='color:lime'>1.1</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.2</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.2</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.3</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [
                             "Is NOT Nomadic"
@@ -7108,6 +7353,13 @@
                               }
                             },
                             {
+                              "factor": 0.5,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_pacifist"
+                              }
+                            },
+                            {
                               "factor": 1.1,
                               "if": {
                                 "fact": "has_ethic",
@@ -7119,6 +7371,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.3,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -7174,7 +7433,7 @@
                 }
               ],
               "weight_modifiers": [
-                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Exotic Gas Extraction<br/>    •   Has Technology: Exotic Gas Refining<br/>    •   Has the has_market_access country flag",
+                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Exotic Gas Extraction<br/>    •   Has Technology: Exotic Gas Refining<br/>    •   Has the has market access country flag",
                 "(×<b style='color:lime'>1.5</b>) Is scholarium specialist subject"
               ],
               "potential": [],
@@ -7192,7 +7451,7 @@
                         "value": "tech_exotic_gases"
                       },
                       {
-                        "unknown": "Has the has_market_access country flag"
+                        "unknown": "Has the has market access country flag"
                       }
                     ]
                   }
@@ -7339,7 +7598,7 @@
                       "category": "Computing",
                       "cost": 4000,
                       "feature_unlocks": [
-                        "[GetSpecialist] Pop Resource Output +2%"
+                        "[pop_cat_specialist.GetIcon] [pop_cat_specialist.GetNamePlural] Pop Resource Output +2%"
                       ],
                       "is_dangerous": false,
                       "is_rare": false,
@@ -7642,6 +7901,7 @@
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
                         "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic",
                         "(×<b style='color:red'>0.5</b>) Does NOT have Technology: Red Lasers"
                       ],
                       "potential": [],
@@ -7658,6 +7918,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         },
                         {
@@ -7702,7 +7969,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -7718,6 +7986,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -8083,11 +8358,12 @@
                           "prerequisites_names": [],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [
                             "Has Red Giant Origin",
-                            "Has the starfire_cannon_unlocked country flag"
+                            "Has the starfire cannon unlocked country flag"
                           ],
                           "weight_rules": [
                             {
@@ -8103,6 +8379,13 @@
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
                               }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
+                              }
                             }
                           ],
                           "potential_rules": [
@@ -8111,7 +8394,7 @@
                               "value": "origin_red_giant"
                             },
                             {
-                              "unknown": "Has the starfire_cannon_unlocked country flag"
+                              "unknown": "Has the starfire cannon unlocked country flag"
                             }
                           ],
                           "children": [],
@@ -8356,7 +8639,7 @@
                           "potential": [
                             "Has DLC The Machine Age",
                             "Has Cosmogenesis Ascension Perk",
-                            "Does NOT have the cosmogenesis_aborted country flag"
+                            "Does NOT have the cosmogenesis aborted country flag"
                           ],
                           "weight_rules": [
                             {
@@ -8383,7 +8666,7 @@
                             {
                               "none": [
                                 {
-                                  "unknown": "Has the cosmogenesis_aborted country flag"
+                                  "unknown": "Has the cosmogenesis aborted country flag"
                                 }
                               ]
                             }
@@ -10879,7 +11162,7 @@
                                 }
                               ],
                               "weight_modifiers": [
-                                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has the sr_dark_matter_found country flag<br/>    •   Any System within borders<br/>\t    •   Any Planet<br/>\t\t    •   Has £sr_dark_matter£ Dark Matter greater than 0<br/>    •   All must be true<br/>\t    •   Is Nomadic<br/>\t    •   Any Owned Starbase<br/>\t\t    •   Has starbase size: Waystation<br/>\t\t    •   Solar System<br/>\t\t\t    •   Any Planet<br/>\t\t\t\t    •   Has £sr_dark_matter£ Dark Matter greater than 0<br/>    •   Any Country Relation<br/>\t    •   All must be true<br/>\t\t    •   Is of country type: default<br/>\t\t    •   Has communication with our Empire<br/>\t\t    •   Has Technology: Dark Matter Drawing"
+                                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has the sr dark matter found country flag<br/>    •   Any System within borders<br/>\t    •   Any Planet<br/>\t\t    •   Has £sr_dark_matter£ Dark Matter greater than 0<br/>    •   All must be true<br/>\t    •   Is Nomadic<br/>\t    •   Any Owned Starbase<br/>\t\t    •   Has starbase size: Waystation<br/>\t\t    •   Solar System<br/>\t\t\t    •   Any Planet<br/>\t\t\t\t    •   Has £sr_dark_matter£ Dark Matter greater than 0<br/>    •   Any Country Relation<br/>\t    •   All must be true<br/>\t\t    •   Is of country type: default<br/>\t\t    •   Has communication with our Empire<br/>\t\t    •   Has Technology: Dark Matter Drawing"
                               ],
                               "potential": [],
                               "weight_rules": [
@@ -10888,7 +11171,7 @@
                                   "if": {
                                     "none": [
                                       {
-                                        "unknown": "Has the sr_dark_matter_found country flag"
+                                        "unknown": "Has the sr dark matter found country flag"
                                       },
                                       {
                                         "unknown": "Any System within borders\n    •   Any Planet\n\t    •   Has £sr_dark_matter£ Dark Matter greater than 0"
@@ -11229,7 +11512,7 @@
                               "weight_modifiers": [],
                               "potential": [
                                 "Has DLC The Machine Age",
-                                "Has the synth_queen_knowledge country flag"
+                                "Has the synth queen knowledge country flag"
                               ],
                               "weight_rules": [],
                               "potential_rules": [
@@ -11242,7 +11525,7 @@
                                   ]
                                 },
                                 {
-                                  "unknown": "Has the synth_queen_knowledge country flag"
+                                  "unknown": "Has the synth queen knowledge country flag"
                                 }
                               ],
                               "children": [],

@@ -1,6 +1,38 @@
 {
   "ethics": [
     {
+      "key": "ethic_absolute_authoritarian",
+      "name": "Absolute Authoritarian"
+    },
+    {
+      "key": "ethic_absolute_egalitarian",
+      "name": "Absolute Egalitarian"
+    },
+    {
+      "key": "ethic_absolute_materialist",
+      "name": "Absolute Materialist"
+    },
+    {
+      "key": "ethic_absolute_militarist",
+      "name": "Absolute Militarist"
+    },
+    {
+      "key": "ethic_absolute_pacifist",
+      "name": "Absolute Pacifist"
+    },
+    {
+      "key": "ethic_absolute_spiritualist",
+      "name": "Absolute Spiritualist"
+    },
+    {
+      "key": "ethic_absolute_xenophile",
+      "name": "Absolute Xenophile"
+    },
+    {
+      "key": "ethic_absolute_xenophobe",
+      "name": "Absolute Xenophobe"
+    },
+    {
       "key": "ethic_authoritarian",
       "name": "Authoritarian"
     },
@@ -680,6 +712,10 @@
     {
       "key": "The Machine Age",
       "name": "The Machine Age"
+    },
+    {
+      "key": "Willpower",
+      "name": "Willpower:"
     }
   ]
 }

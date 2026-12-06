@@ -175,7 +175,7 @@
     "category": "New Worlds",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "Max Districts (Non-artificial planets only) +1"
     ],
     "is_dangerous": false,
@@ -315,7 +315,7 @@
     "category": "Computing",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "Resources Produced from Mining Stations +5%",
       "Resources Produced from Research Stations +5%",
       "Station Upkeep -50%"
@@ -496,7 +496,7 @@
     "potential": [
       "Has DLC Nemesis",
       "Has Galactic Nemesis Ascension Perk",
-      "Has the can_build_star_eaters country flag"
+      "Has the can build star eaters country flag"
     ],
     "weight_rules": [],
     "potential_rules": [
@@ -513,7 +513,7 @@
         "value": "ap_become_the_crisis"
       },
       {
-        "unknown": "Has the can_build_star_eaters country flag"
+        "unknown": "Has the can build star eaters country flag"
       }
     ],
     "children": [],
@@ -879,7 +879,7 @@
     "category": "Statecraft",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "The Empire Size Effect is modified by: -5%"
     ],
     "is_dangerous": false,
@@ -1521,7 +1521,7 @@
     "name": "Mark of the Composer",
     "description": "We have discovered how to let psionic energy flow through our ships. Armed with this knowledge, we can now imbue our vessels with the powers of our patron.",
     "area": "society",
-    "base_factor": 0.0,
+    "base_factor": 1.0,
     "base_weight": 0.0,
     "category": "Psionics",
     "cost": 60000,
@@ -1555,7 +1555,7 @@
     "name": "Mark of the Cradle",
     "description": "We have discovered how to let psionic energy flow through our ships. Armed with this knowledge, we can now imbue our vessels with the powers of our patron.",
     "area": "society",
-    "base_factor": 0.0,
+    "base_factor": 1.0,
     "base_weight": 0.0,
     "category": "Psionics",
     "cost": 60000,
@@ -1589,7 +1589,7 @@
     "name": "Mark of the Eater",
     "description": "We have discovered how to let psionic energy flow through our ships. Armed with this knowledge, we can now imbue our vessels with the powers of our patron.",
     "area": "society",
-    "base_factor": 0.0,
+    "base_factor": 1.0,
     "base_weight": 0.0,
     "category": "Psionics",
     "cost": 60000,
@@ -1623,7 +1623,7 @@
     "name": "Mark of the Instrument",
     "description": "We have discovered how to let psionic energy flow through our ships. Armed with this knowledge, we can now imbue our vessels with the powers of our patron.",
     "area": "society",
-    "base_factor": 0.0,
+    "base_factor": 1.0,
     "base_weight": 0.0,
     "category": "Psionics",
     "cost": 60000,
@@ -1657,7 +1657,7 @@
     "name": "Mark of the Whisperers",
     "description": "We have discovered how to let psionic energy flow through our ships. Armed with this knowledge, we can now imbue our vessels with the powers of our patron.",
     "area": "society",
-    "base_factor": 0.0,
+    "base_factor": 1.0,
     "base_weight": 0.0,
     "category": "Psionics",
     "cost": 60000,
@@ -1750,14 +1750,14 @@
     "tier": 2,
     "prerequisites_names": [],
     "weight_modifiers": [
-      "(+) Has the crystal_armor_1_weight country flag"
+      "(+) Has the crystal armor 1 weight country flag"
     ],
     "potential": [],
     "weight_rules": [
       {
         "add": 5,
         "if": {
-          "unknown": "Has the crystal_armor_1_weight country flag"
+          "unknown": "Has the crystal armor 1 weight country flag"
         }
       }
     ],
@@ -1791,6 +1791,41 @@
     "potential": [],
     "weight_rules": [],
     "potential_rules": [],
+    "children": [],
+    "is_event": true,
+    "source": "vanilla"
+  },
+  {
+    "key": "tech_cultural_envoys",
+    "name": "[GetCulturalEnvoyNamePlural]",
+    "description": "There are few instruments better suited to carrying our ideals across the stars than dedicated starships. By deploying [GetCulturalEnvoyNamePlural] in orbit around foreign colonies, we can gradually sway their populations through direct and carefully guided messaging.",
+    "area": "society",
+    "base_factor": 1.0,
+    "base_weight": 0.0,
+    "category": "Statecraft",
+    "cost": 2000,
+    "feature_unlocks": [],
+    "is_dangerous": false,
+    "is_rare": false,
+    "is_start_tech": false,
+    "prerequisites": [],
+    "tier": 2,
+    "prerequisites_names": [],
+    "weight_modifiers": [],
+    "potential": [
+      "Has DLC Willpower"
+    ],
+    "weight_rules": [],
+    "potential_rules": [
+      {
+        "all": [
+          {
+            "fact": "host_has_dlc",
+            "value": "Willpower"
+          }
+        ]
+      }
+    ],
     "children": [],
     "is_event": true,
     "source": "vanilla"
@@ -1973,7 +2008,7 @@
     "tier": 5,
     "prerequisites_names": [],
     "weight_modifiers": [
-      "(×<b style='color:red'>0.0</b>) Does NOT have the Covenant: End of the Cycle country flag"
+      "(×<b style='color:red'>0.0</b>) Does NOT have the covenant end of the cycle country flag"
     ],
     "potential": [],
     "weight_rules": [
@@ -1982,7 +2017,7 @@
         "if": {
           "none": [
             {
-              "unknown": "Has the Covenant: End of the Cycle country flag"
+              "unknown": "Has the covenant end of the cycle country flag"
             }
           ]
         }
@@ -2180,14 +2215,14 @@
     "prerequisites_names": [],
     "weight_modifiers": [],
     "potential": [
-      "Does NOT have the l_cluster_opened global flag"
+      "Does NOT have the l cluster opened global flag"
     ],
     "weight_rules": [],
     "potential_rules": [
       {
         "none": [
           {
-            "unknown": "Has the l_cluster_opened global flag"
+            "unknown": "Has the l cluster opened global flag"
           }
         ]
       }
@@ -2243,9 +2278,9 @@
     "category": "Industry",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
       "District Cost -30%",
-      "Empire Size from Districts -30%"
+      "Empire Size from Districts -30%",
+      "Envoy Capacity "
     ],
     "is_dangerous": false,
     "is_rare": false,
@@ -2548,7 +2583,7 @@
     "category": "Computing",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "Research Speed +5%"
     ],
     "is_dangerous": false,
@@ -2650,7 +2685,7 @@
     "category": "Voidcraft",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "Time Spent Missing In Action -15%"
     ],
     "is_dangerous": false,
@@ -2688,7 +2723,7 @@
     "category": "Military Theory",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys "
+      "Envoy Capacity "
     ],
     "is_dangerous": false,
     "is_rare": false,
@@ -2746,7 +2781,7 @@
     "name": "Psi Jump Drive",
     "description": "The Psi Jump Drive harnesses the psi energies emitted by the crew to force the vessel through the very fabric of reality, instantly \"jumping\" vast distances.",
     "area": "society",
-    "base_factor": 0.0,
+    "base_factor": 1.0,
     "base_weight": 0.0,
     "category": "Psionics",
     "cost": 20000,
@@ -2768,92 +2803,11 @@
         "key": "tech_precognition_interface"
       }
     ],
-    "weight_modifiers": [
-      "(×<b style='color:red'>0.1</b>) All must be false<br/>    •   Has council member with trait: Expertise: Psionics<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
-      "(×<b style='color:lime'>1.5</b>) Has Grasp the Void Ascension Perk",
-      "(×<b style='color:lime'>5.0</b>) One must be true<br/>    •   Has Government Civic: Eager Explorers<br/>    •   Has Government Civic: Privatized Exploration<br/>    •   Has Government Civic: Stargazers<br/>    •   Has Government Civic: Exploration Protocols",
-      "(×<b style='color:lime'>1.5</b>) Has the jaunted_traveler_secret_revealed country flag"
-    ],
+    "weight_modifiers": [],
     "potential": [
       "One must be true\n    •   Has DLC Shadows of the Shroud\n    •   Does NOT have Gestalt Consciousness Ethic"
     ],
-    "weight_rules": [
-      {
-        "factor": 0.1,
-        "if": {
-          "none": [
-            {
-              "fact": "has_trait_in_council",
-              "value": "leader_trait_expertise_psionics"
-            },
-            {
-              "fact": "has_trait_in_council",
-              "value": "leader_trait_curator"
-            },
-            {
-              "fact": "has_trait_in_council",
-              "value": "leader_trait_spark_of_genius"
-            },
-            {
-              "fact": "has_trait_in_council",
-              "value": "leader_trait_spark_of_genius_2"
-            },
-            {
-              "fact": "has_trait_in_council",
-              "value": "leader_trait_maniacal"
-            },
-            {
-              "fact": "has_trait_in_council",
-              "value": "leader_trait_maniacal_2"
-            },
-            {
-              "fact": "has_trait_in_council",
-              "value": "leader_trait_maniacal_3"
-            }
-          ]
-        }
-      },
-      {
-        "factor": 1.5,
-        "if": {
-          "fact": "has_ascension_perk",
-          "value": "ap_grasp_the_void"
-        }
-      },
-      {
-        "factor": 5.0,
-        "if": {
-          "all": [
-            {
-              "any": [
-                {
-                  "fact": "has_civic",
-                  "value": "civic_eager_explorers"
-                },
-                {
-                  "fact": "has_civic",
-                  "value": "civic_privatized_exploration"
-                },
-                {
-                  "fact": "has_civic",
-                  "value": "civic_hive_stargazers"
-                },
-                {
-                  "fact": "has_civic",
-                  "value": "civic_machine_exploration_protocol"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "factor": 1.5,
-        "if": {
-          "unknown": "Has the jaunted_traveler_secret_revealed country flag"
-        }
-      }
-    ],
+    "weight_rules": [],
     "potential_rules": [
       {
         "any": [
@@ -3239,7 +3193,7 @@
     "name": "Psionic Shields",
     "description": "$tech_psionic_shield_desc.1$ psionic specialists$tech_psionic_shield_desc.2$",
     "area": "society",
-    "base_factor": 0.0,
+    "base_factor": 1.0,
     "base_weight": 0.0,
     "category": "Psionics",
     "cost": 24000,
@@ -3439,7 +3393,7 @@
     "category": "Statecraft",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "Insult Efficiency +50%"
     ],
     "is_dangerous": false,
@@ -3893,7 +3847,7 @@
     "category": "Materials",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       " Produced per 100 [GetFoundrySwapPluralWithIcon] +25%"
     ],
     "is_dangerous": false,
@@ -3959,7 +3913,7 @@
     "category": "Voidcraft",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "Monthly Unity from Hyper Relays +1"
     ],
     "is_dangerous": false,
@@ -4028,7 +3982,7 @@
     "category": "Computing",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
+      "Envoy Capacity ",
       "Operation Difficulty +-1",
       "Operation Speed +10%"
     ],
@@ -4315,7 +4269,7 @@
     "category": "Particles",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys "
+      "Envoy Capacity "
     ],
     "is_dangerous": false,
     "is_rare": false,
@@ -4390,8 +4344,8 @@
     "category": "Statecraft",
     "cost": 3000,
     "feature_unlocks": [
-      "Available Envoys ",
-      "Damage to Rivals +10%"
+      "Damage to Rivals +10%",
+      "Envoy Capacity "
     ],
     "is_dangerous": false,
     "is_rare": false,

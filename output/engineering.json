@@ -332,7 +332,7 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.5</b>) Is prospectorium specialist subject",
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Mote Stabilization<br/>    •   Has Technology: Volatile Material Plants<br/>    •   Has the has_market_access country flag"
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Mote Stabilization<br/>    •   Has Technology: Volatile Material Plants<br/>    •   Has the has market access country flag"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -355,7 +355,7 @@
                                 "value": "tech_volatile_motes"
                               },
                               {
-                                "unknown": "Has the has_market_access country flag"
+                                "unknown": "Has the has market access country flag"
                               }
                             ]
                           }
@@ -467,7 +467,7 @@
               "cost": 1000,
               "feature_unlocks": [
                 "Army Damage +10%",
-                "Job Efficiency for Workers & Menial Drones +5%"
+                "Job Efficiency for [pop_cat_worker.GetNamePlural] & Menial Drones +5%"
               ],
               "is_dangerous": false,
               "is_rare": false,
@@ -515,11 +515,11 @@
                   ],
                   "weight_modifiers": [
                     "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed",
-                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Spiritualist Ethic<br/>    •   Has Fanatic Spiritualist Ethic",
-                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   Has Fanatic Materialist Ethic"
+                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Spiritualist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Spiritualist Ethic<br/>\t    •   Has Absolute Spiritualist Ethic",
+                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Materialist Ethic<br/>\t    •   Has Absolute Materialist Ethic"
                   ],
                   "potential": [
-                    "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
+                    "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
                   ],
                   "weight_rules": [
                     {
@@ -531,14 +531,30 @@
                     {
                       "factor": 0.5,
                       "if": {
-                        "any": [
+                        "all": [
                           {
-                            "fact": "has_ethic",
-                            "value": "ethic_spiritualist"
-                          },
-                          {
-                            "fact": "has_ethic",
-                            "value": "ethic_fanatic_spiritualist"
+                            "any": [
+                              {
+                                "fact": "has_ethic",
+                                "value": "ethic_spiritualist"
+                              },
+                              {
+                                "all": [
+                                  {
+                                    "any": [
+                                      {
+                                        "fact": "has_ethic",
+                                        "value": "ethic_fanatic_spiritualist"
+                                      },
+                                      {
+                                        "fact": "has_ethic",
+                                        "value": "ethic_absolute_spiritualist"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
                           }
                         ]
                       }
@@ -554,8 +570,20 @@
                                 "value": "ethic_materialist"
                               },
                               {
-                                "fact": "has_ethic",
-                                "value": "ethic_fanatic_materialist"
+                                "all": [
+                                  {
+                                    "any": [
+                                      {
+                                        "fact": "has_ethic",
+                                        "value": "ethic_fanatic_materialist"
+                                      },
+                                      {
+                                        "fact": "has_ethic",
+                                        "value": "ethic_absolute_materialist"
+                                      }
+                                    ]
+                                  }
+                                ]
                               }
                             ]
                           }
@@ -573,7 +601,7 @@
                         {
                           "all": [
                             {
-                              "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                              "unknown": "Founder species?: Machine"
                             },
                             {
                               "none": [
@@ -618,7 +646,7 @@
                         "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed"
                       ],
                       "potential": [
-                        "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
+                        "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
                       ],
                       "weight_rules": [
                         {
@@ -638,7 +666,7 @@
                             {
                               "all": [
                                 {
-                                  "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                  "unknown": "Founder species?: Machine"
                                 },
                                 {
                                   "none": [
@@ -689,7 +717,7 @@
                             "(×<b style='color:lime'>2.0</b>) Has Mechanist Origin"
                           ],
                           "potential": [
-                            "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
+                            "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
                           ],
                           "weight_rules": [
                             {
@@ -716,7 +744,7 @@
                                 {
                                   "all": [
                                     {
-                                      "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                      "unknown": "Founder species?: Machine"
                                     },
                                     {
                                       "none": [
@@ -788,7 +816,7 @@
                                     "(×<b style='color:red'>0.5</b>) All must be false<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Expertise: Industry"
                                   ],
                                   "potential": [
-                                    "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
+                                    "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
                                   ],
                                   "weight_rules": [
                                     {
@@ -857,7 +885,7 @@
                                         {
                                           "all": [
                                             {
-                                              "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                              "unknown": "Founder species?: Machine"
                                             },
                                             {
                                               "none": [
@@ -1060,12 +1088,12 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed",
-                        "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Spiritualist Ethic<br/>    •   Has Fanatic Spiritualist Ethic",
-                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   Has Fanatic Materialist Ethic",
+                        "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Spiritualist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Spiritualist Ethic<br/>\t    •   Has Absolute Spiritualist Ethic",
+                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Materialist Ethic<br/>\t    •   Has Absolute Materialist Ethic",
                         "(×<b style='color:lime'>2.0</b>) Has Mechanist Origin"
                       ],
                       "potential": [
-                        "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
+                        "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
                       ],
                       "weight_rules": [
                         {
@@ -1077,14 +1105,30 @@
                         {
                           "factor": 0.5,
                           "if": {
-                            "any": [
+                            "all": [
                               {
-                                "fact": "has_ethic",
-                                "value": "ethic_spiritualist"
-                              },
-                              {
-                                "fact": "has_ethic",
-                                "value": "ethic_fanatic_spiritualist"
+                                "any": [
+                                  {
+                                    "fact": "has_ethic",
+                                    "value": "ethic_spiritualist"
+                                  },
+                                  {
+                                    "all": [
+                                      {
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_fanatic_spiritualist"
+                                          },
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_absolute_spiritualist"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
                               }
                             ]
                           }
@@ -1100,8 +1144,20 @@
                                     "value": "ethic_materialist"
                                   },
                                   {
-                                    "fact": "has_ethic",
-                                    "value": "ethic_fanatic_materialist"
+                                    "all": [
+                                      {
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_fanatic_materialist"
+                                          },
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_absolute_materialist"
+                                          }
+                                        ]
+                                      }
+                                    ]
                                   }
                                 ]
                               }
@@ -1126,7 +1182,7 @@
                             {
                               "all": [
                                 {
-                                  "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                  "unknown": "Founder species?: Machine"
                                 },
                                 {
                                   "none": [
@@ -1198,14 +1254,14 @@
                               ],
                               "weight_modifiers": [
                                 "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed",
-                                "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Spiritualist Ethic<br/>    •   Has Fanatic Spiritualist Ethic",
-                                "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   Has Fanatic Materialist Ethic",
+                                "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Spiritualist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Spiritualist Ethic<br/>\t    •   Has Absolute Spiritualist Ethic",
+                                "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Materialist Ethic<br/>\t    •   Has Absolute Materialist Ethic",
                                 "(×<b style='color:lime'>2.0</b>) Has Mechanist Origin",
                                 "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Expertise: Industry",
                                 "(×<b style='color:lime'>10.0</b>) Has Synthetic Evolution Ascension Perk"
                               ],
                               "potential": [
-                                "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
+                                "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
                               ],
                               "weight_rules": [
                                 {
@@ -1217,14 +1273,30 @@
                                 {
                                   "factor": 0.5,
                                   "if": {
-                                    "any": [
+                                    "all": [
                                       {
-                                        "fact": "has_ethic",
-                                        "value": "ethic_spiritualist"
-                                      },
-                                      {
-                                        "fact": "has_ethic",
-                                        "value": "ethic_fanatic_spiritualist"
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_spiritualist"
+                                          },
+                                          {
+                                            "all": [
+                                              {
+                                                "any": [
+                                                  {
+                                                    "fact": "has_ethic",
+                                                    "value": "ethic_fanatic_spiritualist"
+                                                  },
+                                                  {
+                                                    "fact": "has_ethic",
+                                                    "value": "ethic_absolute_spiritualist"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
                                       }
                                     ]
                                   }
@@ -1240,8 +1312,20 @@
                                             "value": "ethic_materialist"
                                           },
                                           {
-                                            "fact": "has_ethic",
-                                            "value": "ethic_fanatic_materialist"
+                                            "all": [
+                                              {
+                                                "any": [
+                                                  {
+                                                    "fact": "has_ethic",
+                                                    "value": "ethic_fanatic_materialist"
+                                                  },
+                                                  {
+                                                    "fact": "has_ethic",
+                                                    "value": "ethic_absolute_materialist"
+                                                  }
+                                                ]
+                                              }
+                                            ]
                                           }
                                         ]
                                       }
@@ -1308,7 +1392,7 @@
                                     {
                                       "all": [
                                         {
-                                          "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                          "unknown": "Founder species?: Machine"
                                         },
                                         {
                                           "none": [
@@ -1354,7 +1438,7 @@
                                     "(×<b style='color:red'>0.33</b>) Is Necrophage"
                                   ],
                                   "potential": [
-                                    "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
+                                    "All must be false\n    •   Has Gestalt Consciousness Ethic\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic"
                                   ],
                                   "weight_rules": [
                                     {
@@ -1386,7 +1470,7 @@
                                         {
                                           "all": [
                                             {
-                                              "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                              "unknown": "Founder species?: Machine"
                                             },
                                             {
                                               "none": [
@@ -1454,7 +1538,7 @@
                   ],
                   "weight_modifiers": [],
                   "potential": [
-                    "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine_subspecies country flag"
+                    "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine subspecies country flag"
                   ],
                   "weight_rules": [],
                   "potential_rules": [
@@ -1466,7 +1550,7 @@
                         {
                           "all": [
                             {
-                              "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                              "unknown": "Founder species?: Machine"
                             },
                             {
                               "none": [
@@ -1485,7 +1569,7 @@
                             {
                               "all": [
                                 {
-                                  "unknown": "Has the machine_subspecies country flag"
+                                  "unknown": "Has the machine subspecies country flag"
                                 }
                               ]
                             }
@@ -1547,7 +1631,7 @@
                           ],
                           "weight_modifiers": [],
                           "potential": [
-                            "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine_subspecies country flag"
+                            "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine subspecies country flag"
                           ],
                           "weight_rules": [],
                           "potential_rules": [
@@ -1559,7 +1643,7 @@
                                 {
                                   "all": [
                                     {
-                                      "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                      "unknown": "Founder species?: Machine"
                                     },
                                     {
                                       "none": [
@@ -1578,7 +1662,7 @@
                                     {
                                       "all": [
                                         {
-                                          "unknown": "Has the machine_subspecies country flag"
+                                          "unknown": "Has the machine subspecies country flag"
                                         }
                                       ]
                                     }
@@ -1623,7 +1707,7 @@
                                 "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Expertise: Industry"
                               ],
                               "potential": [
-                                "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine_subspecies country flag"
+                                "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine subspecies country flag"
                               ],
                               "weight_rules": [
                                 {
@@ -1671,7 +1755,7 @@
                                     {
                                       "all": [
                                         {
-                                          "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                          "unknown": "Founder species?: Machine"
                                         },
                                         {
                                           "none": [
@@ -1690,7 +1774,7 @@
                                         {
                                           "all": [
                                             {
-                                              "unknown": "Has the machine_subspecies country flag"
+                                              "unknown": "Has the machine subspecies country flag"
                                             }
                                           ]
                                         }
@@ -1738,7 +1822,7 @@
                                 "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Expertise: Industry"
                               ],
                               "potential": [
-                                "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine_subspecies country flag"
+                                "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine subspecies country flag"
                               ],
                               "weight_rules": [
                                 {
@@ -1786,7 +1870,7 @@
                                     {
                                       "all": [
                                         {
-                                          "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                          "unknown": "Founder species?: Machine"
                                         },
                                         {
                                           "none": [
@@ -1805,7 +1889,7 @@
                                         {
                                           "all": [
                                             {
-                                              "unknown": "Has the machine_subspecies country flag"
+                                              "unknown": "Has the machine subspecies country flag"
                                             }
                                           ]
                                         }
@@ -1870,7 +1954,7 @@
                     "(×<b style='color:lime'>10.0</b>) One must be true<br/>    •   Has The Flesh is Weak Ascension Perk<br/>    •   Has Organo-Machine Interfacing Ascension Perk<br/>    •   Has Organo-Machine Interfacing Ascension Perk"
                   ],
                   "potential": [
-                    "One must be true\n    •   All must be true\n\t    •   Does NOT have Machine Intelligence Authority\n\t    •   All must be false\n\t\t    •   Founder Species :\n\t\t\t    •   Is archetype: Machine\n\t\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   Has Government Civic: Driven Assimilator"
+                    "One must be true\n    •   All must be true\n\t    •   Does NOT have Machine Intelligence Authority\n\t    •   All must be false\n\t\t    •   Founder species?: Machine\n\t\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   Has Government Civic: Driven Assimilator"
                   ],
                   "weight_rules": [
                     {
@@ -1910,7 +1994,7 @@
                                 {
                                   "all": [
                                     {
-                                      "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                      "unknown": "Founder species?: Machine"
                                     },
                                     {
                                       "none": [
@@ -1970,7 +2054,7 @@
                 }
               ],
               "weight_modifiers": [
-                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Mote Stabilization<br/>    •   Has Technology: Volatile Material Plants<br/>    •   Has the has_market_access country flag",
+                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Mote Stabilization<br/>    •   Has Technology: Volatile Material Plants<br/>    •   Has the has market access country flag",
                 "(×<b style='color:lime'>1.5</b>) Is prospectorium specialist subject"
               ],
               "potential": [],
@@ -1988,7 +2072,7 @@
                         "value": "tech_volatile_motes"
                       },
                       {
-                        "unknown": "Has the has_market_access country flag"
+                        "unknown": "Has the has market access country flag"
                       }
                     ]
                   }
@@ -2182,7 +2266,7 @@
                 }
               ],
               "weight_modifiers": [
-                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has_market_access country flag",
+                "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has market access country flag",
                 "(×<b style='color:lime'>1.5</b>) Is prospectorium specialist subject"
               ],
               "potential": [
@@ -2202,7 +2286,7 @@
                         "value": "tech_rare_crystals"
                       },
                       {
-                        "unknown": "Has the has_market_access country flag"
+                        "unknown": "Has the has market access country flag"
                       }
                     ]
                   }
@@ -2537,7 +2621,7 @@
                   ],
                   "weight_modifiers": [
                     "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Any Owned Planet<br/>\t    •   null<br/>\t\t    •   If<br/>\t\t\t    •   Uses district set: habitat<br/>\t\t    •   Otherwise<br/>    •   Any Planet within borders<br/>\t    •   One must be true<br/>\t\t    •   Has deposit +1<br/>\t\t    •   Has deposit +2<br/>\t\t    •   Has deposit +3<br/>\t\t    •   Has deposit +4<br/>\t\t    •   Has deposit +5",
-                    "(×<b style='color:red'>0.0</b>) Does NOT have the exotic_gases_found country flag"
+                    "(×<b style='color:red'>0.0</b>) Does NOT have the exotic gases found country flag"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -2559,7 +2643,7 @@
                       "if": {
                         "none": [
                           {
-                            "unknown": "Has the exotic_gases_found country flag"
+                            "unknown": "Has the exotic gases found country flag"
                           }
                         ]
                       }
@@ -2678,7 +2762,7 @@
                               ],
                               "weight_modifiers": [
                                 "(×<b style='color:red'>0.0</b>) No Planet within borders<br/>    •   Has deposit  Living Metal +1",
-                                "(×<b style='color:red'>0.0</b>) Does NOT have the sr_living_metal_found country flag"
+                                "(×<b style='color:red'>0.0</b>) Does NOT have the sr living metal found country flag"
                               ],
                               "potential": [],
                               "weight_rules": [
@@ -2697,7 +2781,7 @@
                                   "if": {
                                     "none": [
                                       {
-                                        "unknown": "Has the sr_living_metal_found country flag"
+                                        "unknown": "Has the sr living metal found country flag"
                                       }
                                     ]
                                   }
@@ -2774,8 +2858,8 @@
                   ],
                   "weight_modifiers": [
                     "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Any Owned Planet<br/>\t    •   null<br/>\t\t    •   If<br/>\t\t\t    •   Uses district set: habitat<br/>\t\t    •   Otherwise<br/>    •   Any Planet within borders<br/>\t    •   One must be true<br/>\t\t    •   Has deposit +1<br/>\t\t    •   Has deposit +2<br/>\t\t    •   Has deposit +3<br/>\t\t    •   Has deposit +4<br/>\t\t    •   Has deposit +5",
-                    "(×<b style='color:red'>0.0</b>) Does NOT have the rare_crystals_found country flag",
-                    "(+) Has the tech_mine_rare_crystals_culling_boost country flag"
+                    "(×<b style='color:red'>0.0</b>) Does NOT have the rare crystals found country flag",
+                    "(+) Has the tech mine rare crystals culling boost country flag"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -2797,7 +2881,7 @@
                       "if": {
                         "none": [
                           {
-                            "unknown": "Has the rare_crystals_found country flag"
+                            "unknown": "Has the rare crystals found country flag"
                           }
                         ]
                       }
@@ -2805,7 +2889,7 @@
                     {
                       "add": 1,
                       "if": {
-                        "unknown": "Has the tech_mine_rare_crystals_culling_boost country flag"
+                        "unknown": "Has the tech mine rare crystals culling boost country flag"
                       }
                     }
                   ],
@@ -3367,7 +3451,7 @@
                         }
                       ],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has_market_access country flag"
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has market access country flag"
                       ],
                       "potential": [
                         "One must be true\n    •   Does NOT have Gestalt Consciousness Ethic\n    •   Has Government Civic: Rogue Servitor\n    •   Has Forever Cruise Origin"
@@ -3386,7 +3470,7 @@
                                 "value": "tech_rare_crystals"
                               },
                               {
-                                "unknown": "Has the has_market_access country flag"
+                                "unknown": "Has the has market access country flag"
                               }
                             ]
                           }
@@ -4161,7 +4245,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -4177,6 +4262,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -4210,7 +4302,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -4226,6 +4319,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -4706,7 +4806,7 @@
                   "prerequisites_names": [],
                   "weight_modifiers": [],
                   "potential": [
-                    "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine_subspecies country flag"
+                    "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine subspecies country flag"
                   ],
                   "weight_rules": [],
                   "potential_rules": [
@@ -4718,7 +4818,7 @@
                         {
                           "all": [
                             {
-                              "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                              "unknown": "Founder species?: Machine"
                             },
                             {
                               "none": [
@@ -4737,7 +4837,7 @@
                             {
                               "all": [
                                 {
-                                  "unknown": "Has the machine_subspecies country flag"
+                                  "unknown": "Has the machine subspecies country flag"
                                 }
                               ]
                             }
@@ -4774,7 +4874,7 @@
                       ],
                       "weight_modifiers": [],
                       "potential": [
-                        "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder Species :\n\t\t    •   Is archetype: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine_subspecies country flag"
+                        "One must be true\n    •   Has Machine Intelligence Authority\n    •   null\n\t    •   Founder species?: Machine\n\t    •   Does NOT have Gestalt Consciousness Ethic\n    •   null\n\t    •   Has Hive Mind Authority\n\t    •   Has the machine subspecies country flag"
                       ],
                       "weight_rules": [],
                       "potential_rules": [
@@ -4786,7 +4886,7 @@
                             {
                               "all": [
                                 {
-                                  "unknown": "Founder Species :\n    •   Is archetype: Machine"
+                                  "unknown": "Founder species?: Machine"
                                 },
                                 {
                                   "none": [
@@ -4805,7 +4905,7 @@
                                 {
                                   "all": [
                                     {
-                                      "unknown": "Has the machine_subspecies country flag"
+                                      "unknown": "Has the machine subspecies country flag"
                                     }
                                   ]
                                 }
@@ -5299,7 +5399,8 @@
               ],
               "weight_modifiers": [
                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
               ],
               "potential": [
                 "All must be false\n    •   Uses ship category: Biological Ships"
@@ -5317,6 +5418,13 @@
                   "if": {
                     "fact": "has_ethic",
                     "value": "ethic_fanatic_militarist"
+                  }
+                },
+                {
+                  "factor": 1.75,
+                  "if": {
+                    "fact": "has_ethic",
+                    "value": "ethic_absolute_militarist"
                   }
                 }
               ],
@@ -5362,7 +5470,8 @@
                   ],
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                   ],
                   "potential": [
                     "All must be false\n    •   Uses ship category: Biological Ships"
@@ -5380,6 +5489,13 @@
                       "if": {
                         "fact": "has_ethic",
                         "value": "ethic_fanatic_militarist"
+                      }
+                    },
+                    {
+                      "factor": 1.75,
+                      "if": {
+                        "fact": "has_ethic",
+                        "value": "ethic_absolute_militarist"
                       }
                     }
                   ],
@@ -5426,7 +5542,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [
                         "All must be false\n    •   Uses ship category: Biological Ships"
@@ -5444,6 +5561,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -5488,7 +5612,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [
                             "All must be false\n    •   Uses ship category: Biological Ships"
@@ -5506,6 +5631,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -5559,9 +5691,7 @@
             "<b>Component</b>: Shard Accelerator",
             "<b>Component</b>: Small Mass Driver",
             "<b>Component</b>: Small Shard Accelerator",
-            "<b>Starbase Module</b>: Gun Battery",
-            "<b>Starbase Module</b>: Mass Driver Battery",
-            "<b>Starbase Module</b>: Planetary Defense Guns"
+            "<b>Starbase Module</b>: Mass Driver Battery"
           ],
           "is_dangerous": false,
           "is_rare": false,
@@ -5608,7 +5738,8 @@
               ],
               "weight_modifiers": [
                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
               ],
               "potential": [],
               "weight_rules": [
@@ -5624,6 +5755,13 @@
                   "if": {
                     "fact": "has_ethic",
                     "value": "ethic_fanatic_militarist"
+                  }
+                },
+                {
+                  "factor": 1.75,
+                  "if": {
+                    "fact": "has_ethic",
+                    "value": "ethic_absolute_militarist"
                   }
                 }
               ],
@@ -5663,7 +5801,8 @@
                   ],
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -5679,6 +5818,13 @@
                       "if": {
                         "fact": "has_ethic",
                         "value": "ethic_fanatic_militarist"
+                      }
+                    },
+                    {
+                      "factor": 1.75,
+                      "if": {
+                        "fact": "has_ethic",
+                        "value": "ethic_absolute_militarist"
                       }
                     }
                   ],
@@ -5718,7 +5864,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -5734,6 +5881,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -5768,7 +5922,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -5784,6 +5939,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -5824,7 +5986,8 @@
                               ],
                               "weight_modifiers": [
                                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                               ],
                               "potential": [],
                               "weight_rules": [
@@ -5840,6 +6003,13 @@
                                   "if": {
                                     "fact": "has_ethic",
                                     "value": "ethic_fanatic_militarist"
+                                  }
+                                },
+                                {
+                                  "factor": 1.75,
+                                  "if": {
+                                    "fact": "has_ethic",
+                                    "value": "ethic_absolute_militarist"
                                   }
                                 }
                               ],
@@ -5886,7 +6056,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -5902,6 +6073,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -6115,6 +6293,7 @@
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
                     "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic",
                     "(×<b style='color:red'>0.5</b>) Does NOT have Technology: Mass Drivers"
                   ],
                   "potential": [],
@@ -6131,6 +6310,13 @@
                       "if": {
                         "fact": "has_ethic",
                         "value": "ethic_fanatic_militarist"
+                      }
+                    },
+                    {
+                      "factor": 1.75,
+                      "if": {
+                        "fact": "has_ethic",
+                        "value": "ethic_absolute_militarist"
                       }
                     },
                     {
@@ -6181,7 +6367,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -6197,6 +6384,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -6236,7 +6430,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -6252,6 +6447,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -6655,8 +6857,8 @@
                         }
                       ],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   Has Fanatic Pacifist Ethic",
-                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic",
+                        "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic",
+                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic",
                         "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
                         "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II",
                         "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk",
@@ -6682,8 +6884,16 @@
                                   {
                                     "all": [
                                       {
-                                        "fact": "has_ethic",
-                                        "value": "ethic_fanatic_pacifist"
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_fanatic_pacifist"
+                                          },
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_absolute_pacifist"
+                                          }
+                                        ]
                                       }
                                     ]
                                   }
@@ -6705,8 +6915,16 @@
                                   {
                                     "all": [
                                       {
-                                        "fact": "has_ethic",
-                                        "value": "ethic_fanatic_militarist"
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_fanatic_militarist"
+                                          },
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_absolute_militarist"
+                                          }
+                                        ]
                                       }
                                     ]
                                   }
@@ -7537,9 +7755,7 @@
                 "<b>Component</b>: Sapient Combat Computer",
                 "<b>Component</b>: Sapient Neurochips",
                 "<b>Component</b>: Space Torpedoes",
-                "<b>Ship Size</b>: Frigate",
-                "<b>Starbase Module</b>: Planetary Defense Batteries",
-                "<b>Starbase Module</b>: Torpedo Battery"
+                "<b>Ship Size</b>: Frigate"
               ],
               "is_dangerous": false,
               "is_rare": false,
@@ -7556,7 +7772,8 @@
               ],
               "weight_modifiers": [
                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
               ],
               "potential": [
                 "One must be true\n    •   All must be false\n\t    •   Uses ship category: Biological Ships\n    •   Has Flood of Supremacy Tradition\n    •   Has crisis level: Risk\n    •   Has Technology: Riddle Escort"
@@ -7574,6 +7791,13 @@
                   "if": {
                     "fact": "has_ethic",
                     "value": "ethic_fanatic_militarist"
+                  }
+                },
+                {
+                  "factor": 1.75,
+                  "if": {
+                    "fact": "has_ethic",
+                    "value": "ethic_absolute_militarist"
                   }
                 }
               ],
@@ -7653,7 +7877,8 @@
                       ],
                       "weight_modifiers": [
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [
                         "All must be false\n    •   Uses ship category: Biological Ships"
@@ -7671,6 +7896,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -7716,7 +7948,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [
                             "All must be false\n    •   Uses ship category: Biological Ships"
@@ -7734,6 +7967,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -9249,7 +9489,7 @@
                       "weight_modifiers": [
                         "(×<b style='color:red'>0.25</b>) All must be false<br/>    •   Has council member with trait: Expertise: Voidcraft<br/>    •   Has council member with trait: Curator",
                         "(×<b style='color:lime'>1.5</b>) Is bulwark specialist subject",
-                        "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic"
                       ],
                       "potential": [],
                       "weight_rules": [
@@ -9287,8 +9527,16 @@
                                   {
                                     "all": [
                                       {
-                                        "fact": "has_ethic",
-                                        "value": "ethic_fanatic_militarist"
+                                        "any": [
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_fanatic_militarist"
+                                          },
+                                          {
+                                            "fact": "has_ethic",
+                                            "value": "ethic_absolute_militarist"
+                                          }
+                                        ]
                                       }
                                     ]
                                   }
@@ -9378,7 +9626,7 @@
                   "tier": 2,
                   "prerequisites_names": [],
                   "weight_modifiers": [
-                    "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic"
+                    "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -9395,8 +9643,16 @@
                               {
                                 "all": [
                                   {
-                                    "fact": "has_ethic",
-                                    "value": "ethic_fanatic_militarist"
+                                    "any": [
+                                      {
+                                        "fact": "has_ethic",
+                                        "value": "ethic_fanatic_militarist"
+                                      },
+                                      {
+                                        "fact": "has_ethic",
+                                        "value": "ethic_absolute_militarist"
+                                      }
+                                    ]
                                   }
                                 ]
                               }
@@ -9459,7 +9715,7 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:red'>0.5</b>) All must be false<br/>    •   Has council member with trait: Expertise: Industry<br/>    •   Has council member with trait: Curator",
-                            "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -9491,8 +9747,16 @@
                                       {
                                         "all": [
                                           {
-                                            "fact": "has_ethic",
-                                            "value": "ethic_fanatic_militarist"
+                                            "any": [
+                                              {
+                                                "fact": "has_ethic",
+                                                "value": "ethic_fanatic_militarist"
+                                              },
+                                              {
+                                                "fact": "has_ethic",
+                                                "value": "ethic_absolute_militarist"
+                                              }
+                                            ]
                                           }
                                         ]
                                       }
@@ -9880,9 +10144,10 @@
                       "tier": 3,
                       "prerequisites_names": [],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has_market_access country flag",
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has market access country flag",
                         "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                       ],
                       "potential": [
                         "Uses ship category: Biological Ships"
@@ -9901,7 +10166,7 @@
                                 "value": "tech_rare_crystals"
                               },
                               {
-                                "unknown": "Has the has_market_access country flag"
+                                "unknown": "Has the has market access country flag"
                               }
                             ]
                           }
@@ -9918,6 +10183,13 @@
                           "if": {
                             "fact": "has_ethic",
                             "value": "ethic_fanatic_militarist"
+                          }
+                        },
+                        {
+                          "factor": 1.75,
+                          "if": {
+                            "fact": "has_ethic",
+                            "value": "ethic_absolute_militarist"
                           }
                         }
                       ],
@@ -9958,7 +10230,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [
                             "Uses ship category: Biological Ships"
@@ -9976,6 +10249,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -10106,7 +10386,7 @@
                           "weight_modifiers": [],
                           "potential": [
                             "Has DLC The Machine Age",
-                            "Has the advanced_identity_creation country flag"
+                            "Has the advanced identity creation country flag"
                           ],
                           "weight_rules": [],
                           "potential_rules": [
@@ -10119,7 +10399,7 @@
                               ]
                             },
                             {
-                              "unknown": "Has the advanced_identity_creation country flag"
+                              "unknown": "Has the advanced identity creation country flag"
                             }
                           ],
                           "children": [],
@@ -10663,7 +10943,7 @@
                     }
                   ],
                   "weight_modifiers": [
-                    "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has_market_access country flag",
+                    "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has market access country flag",
                     "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 25",
                     "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 30",
                     "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 35",
@@ -10687,7 +10967,7 @@
                             "value": "tech_rare_crystals"
                           },
                           {
-                            "unknown": "Has the has_market_access country flag"
+                            "unknown": "Has the has market access country flag"
                           }
                         ]
                       }
@@ -10764,7 +11044,7 @@
                         }
                       ],
                       "weight_modifiers": [
-                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has_market_access country flag",
+                        "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Technology: Rare Crystal Mining<br/>    •   Has Technology: Rare Crystal Manufacturing<br/>    •   Has the has market access country flag",
                         "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 25",
                         "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 30",
                         "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 35",
@@ -10788,7 +11068,7 @@
                                 "value": "tech_rare_crystals"
                               },
                               {
-                                "unknown": "Has the has_market_access country flag"
+                                "unknown": "Has the has market access country flag"
                               }
                             ]
                           }
@@ -10953,7 +11233,8 @@
                           "prerequisites_names": [],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -10969,6 +11250,13 @@
                               "if": {
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
+                              }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
                               }
                             }
                           ],
@@ -11007,7 +11295,8 @@
                               ],
                               "weight_modifiers": [
                                 "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                               ],
                               "potential": [],
                               "weight_rules": [
@@ -11023,6 +11312,13 @@
                                   "if": {
                                     "fact": "has_ethic",
                                     "value": "ethic_fanatic_militarist"
+                                  }
+                                },
+                                {
+                                  "factor": 1.75,
+                                  "if": {
+                                    "fact": "has_ethic",
+                                    "value": "ethic_absolute_militarist"
                                   }
                                 }
                               ],
@@ -12185,7 +12481,8 @@
                     }
                   ],
                   "weight_modifiers": [
-                    "(×<b style='color:red'>0.0</b>) One must be true<br/>    •   Has Storm Chasers Origin<br/>    •   Number of cosmic storms encountered is lower than 3"
+                    "(×<b style='color:red'>0.0</b>) Has Storm Chasers Origin",
+                    "(×<b style='color:red'>0.0</b>) Number of cosmic storms encountered is lower than 3"
                   ],
                   "potential": [
                     "Has DLC Cosmic Storms"
@@ -12194,15 +12491,14 @@
                     {
                       "factor": 0.0,
                       "if": {
-                        "any": [
-                          {
-                            "fact": "has_origin",
-                            "value": "origin_storm_chasers"
-                          },
-                          {
-                            "unknown": "Number of cosmic storms encountered is lower than 3"
-                          }
-                        ]
+                        "fact": "has_origin",
+                        "value": "origin_storm_chasers"
+                      }
+                    },
+                    {
+                      "factor": 0.0,
+                      "if": {
+                        "unknown": "Number of cosmic storms encountered is lower than 3"
                       }
                     }
                   ],
@@ -12947,7 +13243,8 @@
                   "prerequisites_names": [],
                   "weight_modifiers": [
                     "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                   ],
                   "potential": [],
                   "weight_rules": [
@@ -12963,6 +13260,13 @@
                       "if": {
                         "fact": "has_ethic",
                         "value": "ethic_fanatic_militarist"
+                      }
+                    },
+                    {
+                      "factor": 1.75,
+                      "if": {
+                        "fact": "has_ethic",
+                        "value": "ethic_absolute_militarist"
                       }
                     }
                   ],
@@ -13016,7 +13320,8 @@
                           ],
                           "weight_modifiers": [
                             "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic"
+                            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
                           ],
                           "potential": [],
                           "weight_rules": [
@@ -13033,6 +13338,13 @@
                                 "fact": "has_ethic",
                                 "value": "ethic_fanatic_militarist"
                               }
+                            },
+                            {
+                              "factor": 1.75,
+                              "if": {
+                                "fact": "has_ethic",
+                                "value": "ethic_absolute_militarist"
+                              }
                             }
                           ],
                           "potential_rules": [],
@@ -13046,156 +13358,6 @@
                       "source": "vanilla"
                     }
                   ],
-                  "is_event": false,
-                  "source": "vanilla"
-                }
-              ],
-              "is_event": false,
-              "pseudo": true,
-              "source": "vanilla"
-            }
-          ],
-          "is_event": false,
-          "pseudo": true,
-          "source": "vanilla"
-        },
-        {
-          "key": "pseudo_tech_dyson_gun_tier0",
-          "area": "engineering",
-          "base_factor": 1.0,
-          "base_weight": 0.0,
-          "category": "Materials",
-          "cost": 3000,
-          "feature_unlocks": [],
-          "is_dangerous": false,
-          "is_rare": false,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 0,
-          "prerequisites_names": [],
-          "weight_modifiers": [],
-          "potential": [],
-          "weight_rules": [],
-          "potential_rules": [],
-          "children": [
-            {
-              "key": "pseudo_tech_dyson_gun_tier1",
-              "area": "engineering",
-              "base_factor": 1.0,
-              "base_weight": 0.0,
-              "category": "Materials",
-              "cost": 3000,
-              "feature_unlocks": [],
-              "is_dangerous": false,
-              "is_rare": false,
-              "is_start_tech": false,
-              "prerequisites": [],
-              "tier": 1,
-              "prerequisites_names": [],
-              "weight_modifiers": [],
-              "potential": [],
-              "weight_rules": [],
-              "potential_rules": [],
-              "children": [
-                {
-                  "key": "tech_dyson_gun",
-                  "name": "Stellar Cannon",
-                  "description": "Allows us to shoot our energy stockpile at targeted systems",
-                  "area": "engineering",
-                  "base_factor": 0.5,
-                  "base_weight": 35.0,
-                  "category": "Materials",
-                  "cost": 3000,
-                  "feature_unlocks": [
-                    "<b>Mega-Structure</b>: Stellar Cannon",
-                    "<b>Mega-Structure</b>: Stellar Cannon 1",
-                    "<b>Mega-Structure</b>: Stellar Cannon 2",
-                    "<b>Mega-Structure</b>: Stellar Cannon 3"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [],
-                  "tier": 2,
-                  "prerequisites_names": [],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Expertise: Materials<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
-                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has megastructure: Stellar Cannon<br/>    •   Has megastructure: Stellar Cannon 1<br/>    •   Has megastructure: Stellar Cannon 2<br/>    •   Has megastructure: Stellar Cannon 3"
-                  ],
-                  "potential": [
-                    "Has DLC Nomads",
-                    "Is NOT Nomadic"
-                  ],
-                  "weight_rules": [
-                    {
-                      "factor": 0.2,
-                      "if": {
-                        "none": [
-                          {
-                            "fact": "has_trait_in_council",
-                            "value": "leader_trait_expertise_materials"
-                          },
-                          {
-                            "fact": "has_trait_in_council",
-                            "value": "leader_trait_curator"
-                          },
-                          {
-                            "fact": "has_trait_in_council",
-                            "value": "leader_trait_spark_of_genius"
-                          },
-                          {
-                            "fact": "has_trait_in_council",
-                            "value": "leader_trait_spark_of_genius_2"
-                          },
-                          {
-                            "fact": "has_trait_in_council",
-                            "value": "leader_trait_maniacal"
-                          },
-                          {
-                            "fact": "has_trait_in_council",
-                            "value": "leader_trait_maniacal_2"
-                          },
-                          {
-                            "fact": "has_trait_in_council",
-                            "value": "leader_trait_maniacal_3"
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "factor": 2.0,
-                      "if": {
-                        "any": [
-                          {
-                            "unknown": "Has megastructure: Stellar Cannon"
-                          },
-                          {
-                            "unknown": "Has megastructure: Stellar Cannon 1"
-                          },
-                          {
-                            "unknown": "Has megastructure: Stellar Cannon 2"
-                          },
-                          {
-                            "unknown": "Has megastructure: Stellar Cannon 3"
-                          }
-                        ]
-                      }
-                    }
-                  ],
-                  "potential_rules": [
-                    {
-                      "all": [
-                        {
-                          "fact": "host_has_dlc",
-                          "value": "Nomads"
-                        }
-                      ]
-                    },
-                    {
-                      "unknown": "Is NOT Nomadic"
-                    }
-                  ],
-                  "children": [],
                   "is_event": false,
                   "source": "vanilla"
                 }
@@ -13304,7 +13466,7 @@
                           "weight_modifiers": [],
                           "potential": [
                             "Has DLC The Machine Age",
-                            "Has the advanced_identity_creation country flag"
+                            "Has the advanced identity creation country flag"
                           ],
                           "weight_rules": [],
                           "potential_rules": [
@@ -13317,7 +13479,7 @@
                               ]
                             },
                             {
-                              "unknown": "Has the advanced_identity_creation country flag"
+                              "unknown": "Has the advanced identity creation country flag"
                             }
                           ],
                           "children": [],
@@ -14091,13 +14253,13 @@
                                       ],
                                       "weight_modifiers": [
                                         "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Expertise: Particles",
-                                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   Has Fanatic Materialist Ethic"
+                                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Materialist Ethic<br/>\t    •   Has Absolute Materialist Ethic"
                                       ],
                                       "potential": [
                                         "Has DLC Apocalypse",
-                                        "Has the Colossus Project country flag",
-                                        "One must be true\n    •   All must be false\n\t    •   Has Spiritualist Ethic\n\t    •   Has Fanatic Spiritualist Ethic\n    •   NOT One must be true\n\t    •   Has Mind Over Matter Ascension Perk\n\t    •   Has Teachers of the Shroud Origin\n\t    •   Has Endbringers Origin\n\t    •   One must be true\n\t\t    •   Has Government Civic: Chosen\n\t\t    •   Has Government Civic: Chosen Many\n\t\t    •   Has Government Civic: Apostle Network\n\t\t    •   Has Government Civic: Chosen Executives\n\t    •   All must be true\n\t\t    •   Has Shroud-Forged Origin\n\t\t    •   Has the finish_shroud_forged_liberation_flag country flag",
-                                        "All must be false\n    •   Has Pacifist Ethic\n    •   Has Fanatic Pacifist Ethic"
+                                        "Has the colossus project country flag",
+                                        "One must be true\n    •   All must be false\n\t    •   Has Spiritualist Ethic\n\t    •   One must be true\n\t\t    •   Has Fanatic Spiritualist Ethic\n\t\t    •   Has Absolute Spiritualist Ethic\n    •   NOT One must be true\n\t    •   Has Mind Over Matter Ascension Perk\n\t    •   Has Teachers of the Shroud Origin\n\t    •   Has Endbringers Origin\n\t    •   One must be true\n\t\t    •   Has Government Civic: Chosen\n\t\t    •   Has Government Civic: Chosen Many\n\t\t    •   Has Government Civic: Apostle Network\n\t\t    •   Has Government Civic: Chosen Executives\n\t    •   All must be true\n\t\t    •   Has Shroud-Forged Origin\n\t\t    •   Has the finish shroud forged liberation flag country flag",
+                                        "All must be false\n    •   Has Pacifist Ethic\n    •   One must be true\n\t    •   Has Fanatic Pacifist Ethic\n\t    •   Has Absolute Pacifist Ethic"
                                       ],
                                       "weight_rules": [
                                         {
@@ -14138,8 +14300,20 @@
                                                     "value": "ethic_materialist"
                                                   },
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_materialist"
+                                                    "all": [
+                                                      {
+                                                        "any": [
+                                                          {
+                                                            "fact": "has_ethic",
+                                                            "value": "ethic_fanatic_materialist"
+                                                          },
+                                                          {
+                                                            "fact": "has_ethic",
+                                                            "value": "ethic_absolute_materialist"
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -14153,7 +14327,7 @@
                                           "value": "Apocalypse"
                                         },
                                         {
-                                          "unknown": "Has the Colossus Project country flag"
+                                          "unknown": "Has the colossus project country flag"
                                         },
                                         {
                                           "any": [
@@ -14170,8 +14344,16 @@
                                                         {
                                                           "all": [
                                                             {
-                                                              "fact": "has_ethic",
-                                                              "value": "ethic_fanatic_spiritualist"
+                                                              "any": [
+                                                                {
+                                                                  "fact": "has_ethic",
+                                                                  "value": "ethic_fanatic_spiritualist"
+                                                                },
+                                                                {
+                                                                  "fact": "has_ethic",
+                                                                  "value": "ethic_absolute_spiritualist"
+                                                                }
+                                                              ]
                                                             }
                                                           ]
                                                         }
@@ -14230,7 +14412,7 @@
                                                               "value": "origin_shroud_forged"
                                                             },
                                                             {
-                                                              "unknown": "Has the finish_shroud_forged_liberation_flag country flag"
+                                                              "unknown": "Has the finish shroud forged liberation flag country flag"
                                                             }
                                                           ]
                                                         }
@@ -14255,8 +14437,16 @@
                                                     {
                                                       "all": [
                                                         {
-                                                          "fact": "has_ethic",
-                                                          "value": "ethic_fanatic_pacifist"
+                                                          "any": [
+                                                            {
+                                                              "fact": "has_ethic",
+                                                              "value": "ethic_fanatic_pacifist"
+                                                            },
+                                                            {
+                                                              "fact": "has_ethic",
+                                                              "value": "ethic_absolute_pacifist"
+                                                            }
+                                                          ]
                                                         }
                                                       ]
                                                     }
@@ -14298,11 +14488,11 @@
                                       ],
                                       "weight_modifiers": [
                                         "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III<br/>    •   Has council member with trait: Curator<br/>    •   Has council member with trait: Expertise: Field Manipulation",
-                                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   Has Fanatic Pacifist Ethic"
+                                        "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic"
                                       ],
                                       "potential": [
                                         "Has DLC Apocalypse",
-                                        "Has the Colossus Project country flag"
+                                        "Has the colossus project country flag"
                                       ],
                                       "weight_rules": [
                                         {
@@ -14345,8 +14535,16 @@
                                                   {
                                                     "all": [
                                                       {
-                                                        "fact": "has_ethic",
-                                                        "value": "ethic_fanatic_pacifist"
+                                                        "any": [
+                                                          {
+                                                            "fact": "has_ethic",
+                                                            "value": "ethic_fanatic_pacifist"
+                                                          },
+                                                          {
+                                                            "fact": "has_ethic",
+                                                            "value": "ethic_absolute_pacifist"
+                                                          }
+                                                        ]
                                                       }
                                                     ]
                                                   }
@@ -14362,7 +14560,7 @@
                                           "value": "Apocalypse"
                                         },
                                         {
-                                          "unknown": "Has the Colossus Project country flag"
+                                          "unknown": "Has the colossus project country flag"
                                         }
                                       ],
                                       "children": [],
@@ -14399,9 +14597,9 @@
                                       ],
                                       "potential": [
                                         "Has DLC Apocalypse",
-                                        "Has the Colossus Project country flag",
-                                        "One must be true\n    •   Has Spiritualist Ethic\n    •   Has Fanatic Spiritualist Ethic",
-                                        "One must be true\n    •   Has Mind Over Matter Ascension Perk\n    •   Has Teachers of the Shroud Origin\n    •   Has Endbringers Origin\n    •   One must be true\n\t    •   Has Government Civic: Chosen\n\t    •   Has Government Civic: Chosen Many\n\t    •   Has Government Civic: Apostle Network\n\t    •   Has Government Civic: Chosen Executives\n    •   All must be true\n\t    •   Has Shroud-Forged Origin\n\t    •   Has the finish_shroud_forged_liberation_flag country flag"
+                                        "Has the colossus project country flag",
+                                        "One must be true\n    •   Has Spiritualist Ethic\n    •   One must be true\n\t    •   Has Fanatic Spiritualist Ethic\n\t    •   Has Absolute Spiritualist Ethic",
+                                        "One must be true\n    •   Has Mind Over Matter Ascension Perk\n    •   Has Teachers of the Shroud Origin\n    •   Has Endbringers Origin\n    •   One must be true\n\t    •   Has Government Civic: Chosen\n\t    •   Has Government Civic: Chosen Many\n\t    •   Has Government Civic: Apostle Network\n\t    •   Has Government Civic: Chosen Executives\n    •   All must be true\n\t    •   Has Shroud-Forged Origin\n\t    •   Has the finish shroud forged liberation flag country flag"
                                       ],
                                       "weight_rules": [
                                         {
@@ -14438,7 +14636,7 @@
                                           "value": "Apocalypse"
                                         },
                                         {
-                                          "unknown": "Has the Colossus Project country flag"
+                                          "unknown": "Has the colossus project country flag"
                                         },
                                         {
                                           "all": [
@@ -14451,8 +14649,16 @@
                                                 {
                                                   "all": [
                                                     {
-                                                      "fact": "has_ethic",
-                                                      "value": "ethic_fanatic_spiritualist"
+                                                      "any": [
+                                                        {
+                                                          "fact": "has_ethic",
+                                                          "value": "ethic_fanatic_spiritualist"
+                                                        },
+                                                        {
+                                                          "fact": "has_ethic",
+                                                          "value": "ethic_absolute_spiritualist"
+                                                        }
+                                                      ]
                                                     }
                                                   ]
                                                 }
@@ -14507,7 +14713,7 @@
                                                       "value": "origin_shroud_forged"
                                                     },
                                                     {
-                                                      "unknown": "Has the finish_shroud_forged_liberation_flag country flag"
+                                                      "unknown": "Has the finish shroud forged liberation flag country flag"
                                                     }
                                                   ]
                                                 }
@@ -14550,7 +14756,7 @@
                                       ],
                                       "potential": [
                                         "Has DLC Apocalypse",
-                                        "Has the Colossus Project country flag",
+                                        "Has the colossus project country flag",
                                         "One must be true\n    •   Has Red Giant Origin\n    •   One must be true\n\t    •   Has Government Civic: Planet Forgers\n\t    •   Has Government Civic: Volcanic Nesting\n\t    •   Has Government Civic: Thermal Optimizers\n\t    •   Has Government Civic: Planetary Architects\n    •   Founder Species :\n\t    •   Is Thermophile\n    •   Has Galactic Hyperthermia Ascension Perk"
                                       ],
                                       "weight_rules": [
@@ -14588,7 +14794,7 @@
                                           "value": "Apocalypse"
                                         },
                                         {
-                                          "unknown": "Has the Colossus Project country flag"
+                                          "unknown": "Has the colossus project country flag"
                                         },
                                         {
                                           "all": [
@@ -14672,8 +14878,8 @@
                                       ],
                                       "potential": [
                                         "Has DLC Apocalypse",
-                                        "Has the Colossus Project country flag",
-                                        "All must be false\n    •   Has Pacifist Ethic\n    •   Has Fanatic Pacifist Ethic"
+                                        "Has the colossus project country flag",
+                                        "All must be false\n    •   Has Pacifist Ethic\n    •   One must be true\n\t    •   Has Fanatic Pacifist Ethic\n\t    •   Has Absolute Pacifist Ethic"
                                       ],
                                       "weight_rules": [
                                         {
@@ -14710,7 +14916,7 @@
                                           "value": "Apocalypse"
                                         },
                                         {
-                                          "unknown": "Has the Colossus Project country flag"
+                                          "unknown": "Has the colossus project country flag"
                                         },
                                         {
                                           "none": [
@@ -14725,8 +14931,16 @@
                                                     {
                                                       "all": [
                                                         {
-                                                          "fact": "has_ethic",
-                                                          "value": "ethic_fanatic_pacifist"
+                                                          "any": [
+                                                            {
+                                                              "fact": "has_ethic",
+                                                              "value": "ethic_fanatic_pacifist"
+                                                            },
+                                                            {
+                                                              "fact": "has_ethic",
+                                                              "value": "ethic_absolute_pacifist"
+                                                            }
+                                                          ]
                                                         }
                                                       ]
                                                     }
@@ -14771,7 +14985,7 @@
                                       ],
                                       "potential": [
                                         "Has DLC Apocalypse",
-                                        "Has the Colossus Project country flag",
+                                        "Has the colossus project country flag",
                                         "Has Government Civic: Driven Assimilator"
                                       ],
                                       "weight_rules": [
@@ -14809,7 +15023,7 @@
                                           "value": "Apocalypse"
                                         },
                                         {
-                                          "unknown": "Has the Colossus Project country flag"
+                                          "unknown": "Has the colossus project country flag"
                                         },
                                         {
                                           "fact": "has_civic",
@@ -14909,26 +15123,26 @@
                   "prerequisites_names": [],
                   "weight_modifiers": [],
                   "potential": [
-                    "Has the encountered_first_lgate country flag",
-                    "Does NOT have the completed_lcluster_chain country flag",
-                    "Does NOT have the l_cluster_opened global flag"
+                    "Has the encountered first lgate country flag",
+                    "Does NOT have the completed lcluster chain country flag",
+                    "Does NOT have the l cluster opened global flag"
                   ],
                   "weight_rules": [],
                   "potential_rules": [
                     {
-                      "unknown": "Has the encountered_first_lgate country flag"
+                      "unknown": "Has the encountered first lgate country flag"
                     },
                     {
                       "none": [
                         {
-                          "unknown": "Has the completed_lcluster_chain country flag"
+                          "unknown": "Has the completed lcluster chain country flag"
                         }
                       ]
                     },
                     {
                       "none": [
                         {
-                          "unknown": "Has the l_cluster_opened global flag"
+                          "unknown": "Has the l cluster opened global flag"
                         }
                       ]
                     }
@@ -15340,7 +15554,6 @@
                 "<b>Component</b>: Basic Fighter Wing",
                 "<b>Component</b>: Basic Strike Craft",
                 "<b>Component</b>: Enhanced Flagella",
-                "<b>Starbase Module</b>: Hangar Bay",
                 "<b>Starbase Module</b>: Hangar Bays",
                 "<b>Starbase Module</b>: Planetary Defense Hangars"
               ],
@@ -15816,7 +16029,7 @@
                                 "(×<b style='color:lime'>1.5</b>) Number of Wayport is greater than or equal to 3",
                                 "(×<b style='color:lime'>1.5</b>) Number of Wayhold is greater than or equal to 1",
                                 "(×<b style='color:lime'>1.5</b>) Number of Wayhold is greater than or equal to 3",
-                                "(×<b style='color:lime'>1.5</b>) Any Owned Starbase<br/>    •   Has starbase size: Waystation<br/>    •   Solar System<br/>\t    •   Space owner: Mega-Engineering",
+                                "(×<b style='color:lime'>1.5</b>) Any Owned Starbase<br/>    •   Has starbase size: Waystation<br/>    •   Solar System<br/>\t    •   Space owner?: Mega-Engineering",
                                 "(×<b style='color:lime'>20.0</b>) Any Owned Starbase<br/>    •   Has starbase size: Waystation<br/>    •   Solar System<br/>\t    •   Any system megastructure: yes"
                               ],
                               "potential": [],
@@ -15973,7 +16186,7 @@
                                 {
                                   "factor": 1.5,
                                   "if": {
-                                    "unknown": "Any Owned Starbase\n    •   Has starbase size: Waystation\n    •   Solar System\n\t    •   Space owner: Mega-Engineering"
+                                    "unknown": "Any Owned Starbase\n    •   Has starbase size: Waystation\n    •   Solar System\n\t    •   Space owner?: Mega-Engineering"
                                   }
                                 },
                                 {
@@ -16264,8 +16477,8 @@
                                     }
                                   ],
                                   "weight_modifiers": [
-                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   Has Fanatic Pacifist Ethic",
-                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic",
+                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic",
+                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk",
@@ -16290,8 +16503,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_pacifist"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_pacifist"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_pacifist"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -16313,8 +16534,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_militarist"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_militarist"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_militarist"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -16445,8 +16674,8 @@
                                     }
                                   ],
                                   "weight_modifiers": [
-                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   Has Fanatic Pacifist Ethic",
-                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic",
+                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic",
+                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk",
@@ -16471,8 +16700,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_pacifist"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_pacifist"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_pacifist"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -16494,8 +16731,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_militarist"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_militarist"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_militarist"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -16627,8 +16872,8 @@
                                     }
                                   ],
                                   "weight_modifiers": [
-                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Xenophobe Ethic<br/>    •   Has Fanatic Xenophobe Ethic",
-                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Xenophile Ethic<br/>    •   Has Fanatic Xenophile Ethic",
+                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Xenophobe Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Xenophobe Ethic<br/>\t    •   Has Absolute Xenophobe Ethic",
+                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Xenophile Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Xenophile Ethic<br/>\t    •   Has Absolute Xenophile Ethic",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk",
@@ -16652,8 +16897,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_xenophobe"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_xenophobe"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_xenophobe"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -16675,8 +16928,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_xenophile"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_xenophile"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_xenophile"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -16801,8 +17062,8 @@
                                     }
                                   ],
                                   "weight_modifiers": [
-                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   Has Fanatic Militarist Ethic",
-                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   Has Fanatic Pacifist Ethic",
+                                    "(×<b style='color:red'>0.5</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic",
+                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Maniacal<br/>    •   Has council member with trait: Maniacal II<br/>    •   Has council member with trait: Maniacal III",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has council member with trait: Spark of Genius<br/>    •   Has council member with trait: Spark of Genius II",
                                     "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk<br/>    •   Has Galactic Wonders Ascension Perk",
@@ -16827,8 +17088,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_militarist"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_militarist"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_militarist"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }
@@ -16850,8 +17119,16 @@
                                               {
                                                 "all": [
                                                   {
-                                                    "fact": "has_ethic",
-                                                    "value": "ethic_fanatic_pacifist"
+                                                    "any": [
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_fanatic_pacifist"
+                                                      },
+                                                      {
+                                                        "fact": "has_ethic",
+                                                        "value": "ethic_absolute_pacifist"
+                                                      }
+                                                    ]
                                                   }
                                                 ]
                                               }

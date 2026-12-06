@@ -29,8 +29,8 @@ public class StellarisTokenStream extends CommonTokenStream {
                     macroDepth--;
                     continue;
                 }
-                // Inline math @[ ... ] is not evaluated - replace with 0 to keep the file parseable
-                line = line.replaceAll("@\\[[^\\]]*\\]", "0");
+                // Inline math @[ ... ] and @\[ ... ] are not evaluated - replace with 0 to keep the file parseable
+                line = line.replaceAll("@\\\\?\\[[^\\]]*\\]", "0");
                 line = line.replaceAll("\"(north|east|west|south|mid|bow|stern|core|ship|bot_1|bot_2|bot_3)\"","$1");
                 line = line.replaceAll("\"(\\d)\"","fix_$1");
                 line = line.replaceAll("hidden:","");
